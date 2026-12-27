@@ -1,0 +1,112 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    name: Lint, offline tests, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install uv and sync locked environment
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "uv==0.11.32"
+          uv sync --frozen
+      - name: Lint
+        run: uv run ruff check .
+      - name: Check deterministic fixture corpus
+        run: uv run python experiments/generate_corpus.py --check
+      - name: Check pre-registered gate freshness and result
+        run: uv run python experiments/check_gate.py --check
+      - name: Offline tests (unit, corpus, grading, classification, reports, gate)
+        run: uv run pytest -q -m "not live"
+      - name: Build sdist and wheel
+        run: uv build
+
+  live-system:
+    name: Live system tools (rsync, GNU tar, cp -a)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install uv and sync locked environment
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "uv==0.11.32"
+          uv sync --frozen
+      - name: Install system tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends rsync tar coreutils
+          rsync --version | head -1
+          tar --version | head -1
+          cp --version | head -1
+      - name: Live system-tool tests (real rsync, GNU tar, cp -a)
+        run: uv run pytest -q -m "live and not restic"
+      - name: Full 100-fixture matrix for all five system adapters
+        run: |
+          uv run python experiments/run_matrix.py \
+            --adapters system \
+            --fixtures all \
+            --out-dir .runtime/ci-reports/system
+          cat .runtime/ci-reports/system/matrix.md
+      - name: Upload system matrix reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: linkrestore-ci-system
+          path: .runtime/ci-reports/system/
+          if-no-files-found: ignore
+
+  live-restic:
+    name: Live restic ${{ matrix.version }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        version: ["0.19.1", "0.20.0"]
+    env:
+      LINKRESTORE_RESTIC_VERSIONS: ${{ matrix.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install uv and sync locked environment
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "uv==0.11.32"
+          uv sync --frozen
+      - name: Download pinned restic ${{ matrix.version }} and verify SHA-256
+        run: uv run python experiments/setup_tools.py --versions "${{ matrix.version }}"
+      - name: Live restic tests (issue #22085, topology, metadata, repro scripts)
+        run: uv run pytest -q -m "live and restic"
+      - name: Live matrix subset for restic ${{ matrix.version }}
+        run: |
+          uv run python experiments/run_matrix.py \
+            --adapters restic \
+            --restic-versions "${{ matrix.version }}" \
+            --fixtures partial_change,unchanged_topology,unchanged_timestamps \
+            --out-dir ".runtime/ci-reports/restic-${{ matrix.version }}"
+          cat ".runtime/ci-reports/restic-${{ matrix.version }}/matrix.md"
+      - name: Upload restic matrix reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: linkrestore-ci-restic-${{ matrix.version }}
+          path: .runtime/ci-reports/restic-${{ matrix.version }}/
+          if-no-files-found: ignore

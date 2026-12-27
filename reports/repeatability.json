@@ -1,0 +1,290 @@
+{
+  "adapters": [
+    "cp-archive",
+    "restic-0.19.1-always",
+    "restic-0.19.1-if-changed",
+    "restic-0.20.0-if-changed",
+    "rsync-hardlinks",
+    "rsync-hardlinks-inplace",
+    "tar-default",
+    "tar-overwrite"
+  ],
+  "all_identical": true,
+  "by_family": {
+    "cp": {
+      "cases_compared": 6,
+      "differences": 0,
+      "identical": 6,
+      "repeatable": true
+    },
+    "restic": {
+      "cases_compared": 12,
+      "differences": 0,
+      "identical": 12,
+      "repeatable": true
+    },
+    "rsync": {
+      "cases_compared": 12,
+      "differences": 0,
+      "identical": 12,
+      "repeatable": true
+    },
+    "tar": {
+      "cases_compared": 12,
+      "differences": 0,
+      "identical": 12,
+      "repeatable": true
+    }
+  },
+  "cases": [
+    {
+      "adapter": "cp-archive",
+      "fixture_id": "mixed_nested-04",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks",
+      "fixture_id": "mixed_nested-04",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks-inplace",
+      "fixture_id": "mixed_nested-04",
+      "identical": true
+    },
+    {
+      "adapter": "tar-default",
+      "fixture_id": "mixed_nested-04",
+      "identical": true
+    },
+    {
+      "adapter": "tar-overwrite",
+      "fixture_id": "mixed_nested-04",
+      "identical": true
+    },
+    {
+      "adapter": "cp-archive",
+      "fixture_id": "partial_change-08",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks",
+      "fixture_id": "partial_change-08",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks-inplace",
+      "fixture_id": "partial_change-08",
+      "identical": true
+    },
+    {
+      "adapter": "tar-default",
+      "fixture_id": "partial_change-08",
+      "identical": true
+    },
+    {
+      "adapter": "tar-overwrite",
+      "fixture_id": "partial_change-08",
+      "identical": true
+    },
+    {
+      "adapter": "cp-archive",
+      "fixture_id": "split_links-01",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "fixture_id": "split_links-01",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "fixture_id": "split_links-01",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "fixture_id": "split_links-01",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks",
+      "fixture_id": "split_links-01",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks-inplace",
+      "fixture_id": "split_links-01",
+      "identical": true
+    },
+    {
+      "adapter": "tar-default",
+      "fixture_id": "split_links-01",
+      "identical": true
+    },
+    {
+      "adapter": "tar-overwrite",
+      "fixture_id": "split_links-01",
+      "identical": true
+    },
+    {
+      "adapter": "cp-archive",
+      "fixture_id": "unchanged_timestamps-04",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "fixture_id": "unchanged_timestamps-04",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "fixture_id": "unchanged_timestamps-04",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "fixture_id": "unchanged_timestamps-04",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks",
+      "fixture_id": "unchanged_timestamps-04",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks-inplace",
+      "fixture_id": "unchanged_timestamps-04",
+      "identical": true
+    },
+    {
+      "adapter": "tar-default",
+      "fixture_id": "unchanged_timestamps-04",
+      "identical": true
+    },
+    {
+      "adapter": "tar-overwrite",
+      "fixture_id": "unchanged_timestamps-04",
+      "identical": true
+    },
+    {
+      "adapter": "cp-archive",
+      "fixture_id": "unchanged_topology-10",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "fixture_id": "unchanged_topology-10",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "fixture_id": "unchanged_topology-10",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "fixture_id": "unchanged_topology-10",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks",
+      "fixture_id": "unchanged_topology-10",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks-inplace",
+      "fixture_id": "unchanged_topology-10",
+      "identical": true
+    },
+    {
+      "adapter": "tar-default",
+      "fixture_id": "unchanged_topology-10",
+      "identical": true
+    },
+    {
+      "adapter": "tar-overwrite",
+      "fixture_id": "unchanged_topology-10",
+      "identical": true
+    },
+    {
+      "adapter": "cp-archive",
+      "fixture_id": "untouched_extras-02",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "fixture_id": "untouched_extras-02",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "fixture_id": "untouched_extras-02",
+      "identical": true
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "fixture_id": "untouched_extras-02",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks",
+      "fixture_id": "untouched_extras-02",
+      "identical": true
+    },
+    {
+      "adapter": "rsync-hardlinks-inplace",
+      "fixture_id": "untouched_extras-02",
+      "identical": true
+    },
+    {
+      "adapter": "tar-default",
+      "fixture_id": "untouched_extras-02",
+      "identical": true
+    },
+    {
+      "adapter": "tar-overwrite",
+      "fixture_id": "untouched_extras-02",
+      "identical": true
+    }
+  ],
+  "cases_compared": 42,
+  "cases_per_round": 42,
+  "comparison_scope": "outcome signature: classifications, finding, violation types, zero-fill flag, second-restore state-change/changed paths, extra-link-retained flags; excludes numeric zero-filled byte counts",
+  "differences": [],
+  "duration_s": 59.3,
+  "families_with_repeatable_cases": [
+    "cp",
+    "restic",
+    "rsync",
+    "tar"
+  ],
+  "generated_by": "experiments/check_repeatability.py",
+  "identical_cases": 42,
+  "restic_fixtures": [
+    "split_links-01",
+    "unchanged_topology-10",
+    "unchanged_timestamps-04",
+    "untouched_extras-02"
+  ],
+  "rounds": 2,
+  "schema_version": 1,
+  "system_fixtures": [
+    "split_links-01",
+    "unchanged_topology-10",
+    "unchanged_timestamps-04",
+    "partial_change-08",
+    "untouched_extras-02",
+    "mixed_nested-04"
+  ],
+  "tool_versions": {
+    "cp-archive": "cp (GNU coreutils) 9.7",
+    "restic-0.19.1-always": "restic 0.19.1 compiled with go1.26.4 on linux/amd64",
+    "restic-0.19.1-if-changed": "restic 0.19.1 compiled with go1.26.4 on linux/amd64",
+    "restic-0.20.0-if-changed": "restic 0.20.0 compiled with go1.27.4 on linux/amd64",
+    "rsync-hardlinks": "rsync  version 3.5.2  protocol version 33",
+    "rsync-hardlinks-inplace": "rsync  version 3.5.2  protocol version 33",
+    "tar-default": "tar (GNU tar) 1.35",
+    "tar-overwrite": "tar (GNU tar) 1.35"
+  }
+}

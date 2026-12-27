@@ -1,0 +1,71 @@
+{
+  "adapter": "restic-0.20.0-if-changed",
+  "attempts": 1,
+  "condition": "untouched_mtime_changed",
+  "minimization": {
+    "accepted": [
+      {
+        "candidate": "remove source path static.txt",
+        "evaluation": 3,
+        "metric": 35840
+      },
+      {
+        "candidate": "shrink data.bin from 16384 to 8192",
+        "evaluation": 5,
+        "metric": 19456
+      },
+      {
+        "candidate": "shrink data.bin from 8192 to 4096",
+        "evaluation": 7,
+        "metric": 11264
+      }
+    ],
+    "evaluations": 8,
+    "exhausted_budget": true,
+    "final_metric": 11264,
+    "fixture": {
+      "category": "unchanged_timestamps",
+      "description": "same content with source mtime +70s; extra hard link to data",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1521876440,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "unchanged_timestamps-04",
+      "schema_version": 1,
+      "seed": 460070529,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1521876440,
+              "size": 4096
+            },
+            "mtime": 1700000070
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    "initial_metric": 38530
+  },
+  "name": "restic-0.20.0-extra-link-mtime",
+  "origin_classification": "unsupported_semantics",
+  "origin_finding": "restic-extra-link-metadata-propagation",
+  "origin_fixture_id": "unchanged_timestamps-04",
+  "origin_violations": [
+    "untouched_mtime_changed"
+  ],
+  "tool_version": "restic 0.20.0 compiled with go1.27.4 on linux/amd64"
+}

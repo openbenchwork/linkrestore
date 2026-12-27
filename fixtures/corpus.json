@@ -1,0 +1,5332 @@
+{
+  "corpus_seed": 20261119,
+  "count": 100,
+  "fixtures": [
+    {
+      "category": "split_links",
+      "description": "destination group of 2 hard-linked files splits into independent source files",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 587879799,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_links-01",
+      "schema_version": 1,
+      "seed": 1821974184,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 760155104,
+              "size": 4096
+            },
+            "mtime": 1700000010
+          },
+          "b.bin": {
+            "content": {
+              "seed": 2043101474,
+              "size": 1161
+            },
+            "mtime": 1700000011
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 3 hard-linked files splits into independent source files with a source-only added file",
+      "destination": {
+        "files": {
+          "nested/a.bin": {
+            "content": {
+              "seed": 1793249615,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "nested/b.bin": {
+            "link": "nested/a.bin"
+          },
+          "nested/c.bin": {
+            "link": "nested/a.bin"
+          }
+        }
+      },
+      "id": "split_links-02",
+      "schema_version": 1,
+      "seed": 881501070,
+      "source": {
+        "files": {
+          "nested/a.bin": {
+            "content": {
+              "seed": 132977603,
+              "size": 1024
+            },
+            "mtime": 1700000011
+          },
+          "nested/added.txt": {
+            "content": {
+              "seed": 345269205,
+              "size": 513
+            },
+            "mtime": 1700000501
+          },
+          "nested/b.bin": {
+            "content": {
+              "seed": 378442843,
+              "size": 1161
+            },
+            "mtime": 1700000012
+          },
+          "nested/c.bin": {
+            "content": {
+              "seed": 147476464,
+              "size": 4370
+            },
+            "mtime": 1700000013
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 4 hard-linked files splits into independent source files",
+      "destination": {
+        "files": {
+          "a/b/a.bin": {
+            "content": {
+              "seed": 823732574,
+              "size": 16384
+            },
+            "mtime": 1700000000
+          },
+          "a/b/b.bin": {
+            "link": "a/b/a.bin"
+          },
+          "a/b/c.bin": {
+            "link": "a/b/a.bin"
+          },
+          "a/b/d.bin": {
+            "link": "a/b/a.bin"
+          }
+        }
+      },
+      "id": "split_links-03",
+      "schema_version": 1,
+      "seed": 1609184697,
+      "source": {
+        "files": {
+          "a/b/a.bin": {
+            "content": {
+              "seed": 316058872,
+              "size": 8192
+            },
+            "mtime": 1700000012
+          },
+          "a/b/b.bin": {
+            "content": {
+              "seed": 202388051,
+              "size": 8329
+            },
+            "mtime": 1700000013
+          },
+          "a/b/c.bin": {
+            "content": {
+              "seed": 308086134,
+              "size": 1298
+            },
+            "mtime": 1700000014
+          },
+          "a/b/d.bin": {
+            "content": {
+              "seed": 1149773790,
+              "size": 2459
+            },
+            "mtime": 1700000015
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 2 hard-linked files splits into independent source files (first member already matches) with a source-only added file",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1290814896,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_links-04",
+      "schema_version": 1,
+      "seed": 620216556,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1290814896,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "added.txt": {
+            "content": {
+              "seed": 323352934,
+              "size": 515
+            },
+            "mtime": 1700000503
+          },
+          "b.bin": {
+            "content": {
+              "seed": 1970116958,
+              "size": 1161
+            },
+            "mtime": 1700000014
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 3 hard-linked files splits into independent source files",
+      "destination": {
+        "files": {
+          "nested/a.bin": {
+            "content": {
+              "seed": 1044028112,
+              "size": 16384
+            },
+            "mtime": 1700000000
+          },
+          "nested/b.bin": {
+            "link": "nested/a.bin"
+          },
+          "nested/c.bin": {
+            "link": "nested/a.bin"
+          }
+        }
+      },
+      "id": "split_links-05",
+      "schema_version": 1,
+      "seed": 590514841,
+      "source": {
+        "files": {
+          "nested/a.bin": {
+            "content": {
+              "seed": 920160713,
+              "size": 1024
+            },
+            "mtime": 1700000014
+          },
+          "nested/b.bin": {
+            "content": {
+              "seed": 478129,
+              "size": 1161
+            },
+            "mtime": 1700000015
+          },
+          "nested/c.bin": {
+            "content": {
+              "seed": 1388457762,
+              "size": 4370
+            },
+            "mtime": 1700000016
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 4 hard-linked files splits into independent source files with a source-only added file",
+      "destination": {
+        "files": {
+          "a/b/a.bin": {
+            "content": {
+              "seed": 2075888858,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "a/b/b.bin": {
+            "link": "a/b/a.bin"
+          },
+          "a/b/c.bin": {
+            "link": "a/b/a.bin"
+          },
+          "a/b/d.bin": {
+            "link": "a/b/a.bin"
+          }
+        }
+      },
+      "id": "split_links-06",
+      "schema_version": 1,
+      "seed": 539669185,
+      "source": {
+        "files": {
+          "a/b/a.bin": {
+            "content": {
+              "seed": 661663006,
+              "size": 1024
+            },
+            "mtime": 1700000015
+          },
+          "a/b/added.txt": {
+            "content": {
+              "seed": 663809716,
+              "size": 517
+            },
+            "mtime": 1700000505
+          },
+          "a/b/b.bin": {
+            "content": {
+              "seed": 1923237919,
+              "size": 2185
+            },
+            "mtime": 1700000016
+          },
+          "a/b/c.bin": {
+            "content": {
+              "seed": 1020185327,
+              "size": 8466
+            },
+            "mtime": 1700000017
+          },
+          "a/b/d.bin": {
+            "content": {
+              "seed": 2008675814,
+              "size": 4507
+            },
+            "mtime": 1700000018
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 2 hard-linked files splits into independent source files",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1225253971,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_links-07",
+      "schema_version": 1,
+      "seed": 309006969,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1557191961,
+              "size": 8192
+            },
+            "mtime": 1700000016
+          },
+          "b.bin": {
+            "content": {
+              "seed": 2144603064,
+              "size": 1161
+            },
+            "mtime": 1700000017
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 3 hard-linked files splits into independent source files (first member already matches) with a source-only added file",
+      "destination": {
+        "files": {
+          "nested/a.bin": {
+            "content": {
+              "seed": 147816231,
+              "size": 16384
+            },
+            "mtime": 1700000000
+          },
+          "nested/b.bin": {
+            "link": "nested/a.bin"
+          },
+          "nested/c.bin": {
+            "link": "nested/a.bin"
+          }
+        }
+      },
+      "id": "split_links-08",
+      "schema_version": 1,
+      "seed": 562557285,
+      "source": {
+        "files": {
+          "nested/a.bin": {
+            "content": {
+              "seed": 147816231,
+              "size": 16384
+            },
+            "mtime": 1700000000
+          },
+          "nested/added.txt": {
+            "content": {
+              "seed": 1623034847,
+              "size": 519
+            },
+            "mtime": 1700000507
+          },
+          "nested/b.bin": {
+            "content": {
+              "seed": 667118056,
+              "size": 4233
+            },
+            "mtime": 1700000018
+          },
+          "nested/c.bin": {
+            "content": {
+              "seed": 1752078130,
+              "size": 1298
+            },
+            "mtime": 1700000019
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 4 hard-linked files splits into independent source files",
+      "destination": {
+        "files": {
+          "a/b/a.bin": {
+            "content": {
+              "seed": 985895974,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "a/b/b.bin": {
+            "link": "a/b/a.bin"
+          },
+          "a/b/c.bin": {
+            "link": "a/b/a.bin"
+          },
+          "a/b/d.bin": {
+            "link": "a/b/a.bin"
+          }
+        }
+      },
+      "id": "split_links-09",
+      "schema_version": 1,
+      "seed": 796750389,
+      "source": {
+        "files": {
+          "a/b/a.bin": {
+            "content": {
+              "seed": 1664825544,
+              "size": 2048
+            },
+            "mtime": 1700000018
+          },
+          "a/b/b.bin": {
+            "content": {
+              "seed": 178604824,
+              "size": 2185
+            },
+            "mtime": 1700000019
+          },
+          "a/b/c.bin": {
+            "content": {
+              "seed": 247186680,
+              "size": 2322
+            },
+            "mtime": 1700000020
+          },
+          "a/b/d.bin": {
+            "content": {
+              "seed": 958997766,
+              "size": 8603
+            },
+            "mtime": 1700000021
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "split_links",
+      "description": "destination group of 2 hard-linked files splits into independent source files with a source-only added file",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 544684192,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_links-10",
+      "schema_version": 1,
+      "seed": 1756596680,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1859702828,
+              "size": 2048
+            },
+            "mtime": 1700000019
+          },
+          "added.txt": {
+            "content": {
+              "seed": 2115951528,
+              "size": 521
+            },
+            "mtime": 1700000509
+          },
+          "b.bin": {
+            "content": {
+              "seed": 1717548229,
+              "size": 8329
+            },
+            "mtime": 1700000020
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "2 independent destination files merge into one source hard-link group; all members have different old content",
+      "destination": {
+        "files": {
+          "f0.bin": {
+            "content": {
+              "seed": 1329345939,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "f1.bin": {
+            "content": {
+              "seed": 1979920674,
+              "size": 1121
+            },
+            "mtime": 1700000001
+          }
+        }
+      },
+      "id": "merge_links-01",
+      "schema_version": 1,
+      "seed": 2130611509,
+      "source": {
+        "files": {
+          "f0.bin": {
+            "content": {
+              "seed": 1408179951,
+              "size": 1536
+            },
+            "mtime": 1700000020
+          },
+          "f1.bin": {
+            "link": "f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "3 independent destination files merge into one source hard-link group; first member already matches target; others must link to it",
+      "destination": {
+        "files": {
+          "data/f0.bin": {
+            "content": {
+              "seed": 472246977,
+              "size": 1536
+            },
+            "mtime": 1700000021
+          },
+          "data/f1.bin": {
+            "content": {
+              "seed": 24430046,
+              "size": 1077
+            },
+            "mtime": 1700000001
+          },
+          "data/f2.bin": {
+            "content": {
+              "seed": 1858422975,
+              "size": 1130
+            },
+            "mtime": 1700000002
+          }
+        }
+      },
+      "id": "merge_links-02",
+      "schema_version": 1,
+      "seed": 2004873065,
+      "source": {
+        "files": {
+          "data/f0.bin": {
+            "content": {
+              "seed": 472246977,
+              "size": 1536
+            },
+            "mtime": 1700000021
+          },
+          "data/f1.bin": {
+            "link": "data/f0.bin"
+          },
+          "data/f2.bin": {
+            "link": "data/f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "4 independent destination files merge into one source hard-link group; all members have different old content",
+      "destination": {
+        "files": {
+          "x/y/f0.bin": {
+            "content": {
+              "seed": 1345349998,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "x/y/f1.bin": {
+            "content": {
+              "seed": 283017415,
+              "size": 2145
+            },
+            "mtime": 1700000001
+          },
+          "x/y/f2.bin": {
+            "content": {
+              "seed": 1312489215,
+              "size": 1218
+            },
+            "mtime": 1700000002
+          },
+          "x/y/f3.bin": {
+            "content": {
+              "seed": 1318538881,
+              "size": 3363
+            },
+            "mtime": 1700000003
+          }
+        }
+      },
+      "id": "merge_links-03",
+      "schema_version": 1,
+      "seed": 1919969975,
+      "source": {
+        "files": {
+          "x/y/f0.bin": {
+            "content": {
+              "seed": 852865411,
+              "size": 6144
+            },
+            "mtime": 1700000022
+          },
+          "x/y/f1.bin": {
+            "link": "x/y/f0.bin"
+          },
+          "x/y/f2.bin": {
+            "link": "x/y/f0.bin"
+          },
+          "x/y/f3.bin": {
+            "link": "x/y/f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "2 independent destination files merge into one source hard-link group; first member already matches target; others must link to it",
+      "destination": {
+        "files": {
+          "f0.bin": {
+            "content": {
+              "seed": 833921623,
+              "size": 1536
+            },
+            "mtime": 1700000023
+          },
+          "f1.bin": {
+            "content": {
+              "seed": 553913238,
+              "size": 1077
+            },
+            "mtime": 1700000001
+          }
+        }
+      },
+      "id": "merge_links-04",
+      "schema_version": 1,
+      "seed": 504099145,
+      "source": {
+        "files": {
+          "f0.bin": {
+            "content": {
+              "seed": 833921623,
+              "size": 1536
+            },
+            "mtime": 1700000023
+          },
+          "f1.bin": {
+            "link": "f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "3 independent destination files merge into one source hard-link group; all members have different old content",
+      "destination": {
+        "files": {
+          "data/f0.bin": {
+            "content": {
+              "seed": 1587137123,
+              "size": 3072
+            },
+            "mtime": 1700000000
+          },
+          "data/f1.bin": {
+            "content": {
+              "seed": 981321081,
+              "size": 3169
+            },
+            "mtime": 1700000001
+          },
+          "data/f2.bin": {
+            "content": {
+              "seed": 67221954,
+              "size": 2242
+            },
+            "mtime": 1700000002
+          }
+        }
+      },
+      "id": "merge_links-05",
+      "schema_version": 1,
+      "seed": 395054889,
+      "source": {
+        "files": {
+          "data/f0.bin": {
+            "content": {
+              "seed": 842835063,
+              "size": 12288
+            },
+            "mtime": 1700000024
+          },
+          "data/f1.bin": {
+            "link": "data/f0.bin"
+          },
+          "data/f2.bin": {
+            "link": "data/f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "4 independent destination files merge into one source hard-link group; first member already matches target; others must link to it",
+      "destination": {
+        "files": {
+          "x/y/f0.bin": {
+            "content": {
+              "seed": 1184311936,
+              "size": 6144
+            },
+            "mtime": 1700000025
+          },
+          "x/y/f1.bin": {
+            "content": {
+              "seed": 333026466,
+              "size": 1077
+            },
+            "mtime": 1700000001
+          },
+          "x/y/f2.bin": {
+            "content": {
+              "seed": 325271579,
+              "size": 3178
+            },
+            "mtime": 1700000002
+          },
+          "x/y/f3.bin": {
+            "content": {
+              "seed": 1972392276,
+              "size": 1183
+            },
+            "mtime": 1700000003
+          }
+        }
+      },
+      "id": "merge_links-06",
+      "schema_version": 1,
+      "seed": 1337238397,
+      "source": {
+        "files": {
+          "x/y/f0.bin": {
+            "content": {
+              "seed": 1184311936,
+              "size": 6144
+            },
+            "mtime": 1700000025
+          },
+          "x/y/f1.bin": {
+            "link": "x/y/f0.bin"
+          },
+          "x/y/f2.bin": {
+            "link": "x/y/f0.bin"
+          },
+          "x/y/f3.bin": {
+            "link": "x/y/f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "2 independent destination files merge into one source hard-link group; all members have different old content",
+      "destination": {
+        "files": {
+          "f0.bin": {
+            "content": {
+              "seed": 1446777354,
+              "size": 3072
+            },
+            "mtime": 1700000000
+          },
+          "f1.bin": {
+            "content": {
+              "seed": 1106982146,
+              "size": 3169
+            },
+            "mtime": 1700000001
+          }
+        }
+      },
+      "id": "merge_links-07",
+      "schema_version": 1,
+      "seed": 272199695,
+      "source": {
+        "files": {
+          "f0.bin": {
+            "content": {
+              "seed": 205061535,
+              "size": 3072
+            },
+            "mtime": 1700000026
+          },
+          "f1.bin": {
+            "link": "f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "3 independent destination files merge into one source hard-link group; first member already matches target; others must link to it",
+      "destination": {
+        "files": {
+          "data/f0.bin": {
+            "content": {
+              "seed": 453294957,
+              "size": 3072
+            },
+            "mtime": 1700000027
+          },
+          "data/f1.bin": {
+            "content": {
+              "seed": 632184433,
+              "size": 2101
+            },
+            "mtime": 1700000001
+          },
+          "data/f2.bin": {
+            "content": {
+              "seed": 737970935,
+              "size": 2154
+            },
+            "mtime": 1700000002
+          }
+        }
+      },
+      "id": "merge_links-08",
+      "schema_version": 1,
+      "seed": 907256076,
+      "source": {
+        "files": {
+          "data/extra_new.txt": {
+            "content": {
+              "seed": 127414493,
+              "size": 707
+            },
+            "mtime": 1700000097
+          },
+          "data/f0.bin": {
+            "content": {
+              "seed": 453294957,
+              "size": 3072
+            },
+            "mtime": 1700000027
+          },
+          "data/f1.bin": {
+            "link": "data/f0.bin"
+          },
+          "data/f2.bin": {
+            "link": "data/f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "4 independent destination files merge into one source hard-link group; all members have different old content",
+      "destination": {
+        "files": {
+          "x/y/f0.bin": {
+            "content": {
+              "seed": 1862729297,
+              "size": 3072
+            },
+            "mtime": 1700000000
+          },
+          "x/y/f1.bin": {
+            "content": {
+              "seed": 749922328,
+              "size": 2145
+            },
+            "mtime": 1700000001
+          },
+          "x/y/f2.bin": {
+            "content": {
+              "seed": 1512031635,
+              "size": 2242
+            },
+            "mtime": 1700000002
+          },
+          "x/y/f3.bin": {
+            "content": {
+              "seed": 93282648,
+              "size": 3363
+            },
+            "mtime": 1700000003
+          }
+        }
+      },
+      "id": "merge_links-09",
+      "schema_version": 1,
+      "seed": 330221668,
+      "source": {
+        "files": {
+          "x/y/extra_new.txt": {
+            "content": {
+              "seed": 1865673356,
+              "size": 708
+            },
+            "mtime": 1700000098
+          },
+          "x/y/f0.bin": {
+            "content": {
+              "seed": 343006608,
+              "size": 3072
+            },
+            "mtime": 1700000028
+          },
+          "x/y/f1.bin": {
+            "link": "x/y/f0.bin"
+          },
+          "x/y/f2.bin": {
+            "link": "x/y/f0.bin"
+          },
+          "x/y/f3.bin": {
+            "link": "x/y/f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "merge_links",
+      "description": "2 independent destination files merge into one source hard-link group; first member already matches target; others must link to it",
+      "destination": {
+        "files": {
+          "f0.bin": {
+            "content": {
+              "seed": 200629724,
+              "size": 1536
+            },
+            "mtime": 1700000029
+          },
+          "f1.bin": {
+            "content": {
+              "seed": 1374703797,
+              "size": 3125
+            },
+            "mtime": 1700000001
+          }
+        }
+      },
+      "id": "merge_links-10",
+      "schema_version": 1,
+      "seed": 108723630,
+      "source": {
+        "files": {
+          "extra_new.txt": {
+            "content": {
+              "seed": 1038550015,
+              "size": 709
+            },
+            "mtime": 1700000099
+          },
+          "f0.bin": {
+            "content": {
+              "seed": 200629724,
+              "size": 1536
+            },
+            "mtime": 1700000029
+          },
+          "f1.bin": {
+            "link": "f0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "2 independent destination files with identical content/mtime must merge into one hard-link group",
+      "destination": {
+        "files": {
+          "m0.bin": {
+            "content": {
+              "seed": 550148614,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "m1.bin": {
+            "content": {
+              "seed": 550148614,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          }
+        }
+      },
+      "id": "unchanged_topology-01",
+      "schema_version": 1,
+      "seed": 2060241766,
+      "source": {
+        "files": {
+          "m0.bin": {
+            "content": {
+              "seed": 550148614,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "m1.bin": {
+            "link": "m0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "3 independent destination files with identical content/mtime must merge into one hard-link group",
+      "destination": {
+        "files": {
+          "p/m0.bin": {
+            "content": {
+              "seed": 752067574,
+              "size": 4096
+            },
+            "mtime": 1700000100
+          },
+          "p/m1.bin": {
+            "content": {
+              "seed": 752067574,
+              "size": 4096
+            },
+            "mtime": 1700000100
+          },
+          "p/m2.bin": {
+            "content": {
+              "seed": 752067574,
+              "size": 4096
+            },
+            "mtime": 1700000100
+          }
+        }
+      },
+      "id": "unchanged_topology-02",
+      "schema_version": 1,
+      "seed": 1525944036,
+      "source": {
+        "files": {
+          "p/m0.bin": {
+            "content": {
+              "seed": 752067574,
+              "size": 4096
+            },
+            "mtime": 1700000100
+          },
+          "p/m1.bin": {
+            "link": "p/m0.bin"
+          },
+          "p/m2.bin": {
+            "link": "p/m0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "2 independent destination files with identical content/mtime must merge into one hard-link group",
+      "destination": {
+        "files": {
+          "m0.bin": {
+            "content": {
+              "seed": 1799549813,
+              "size": 8192
+            },
+            "mtime": 1700000200
+          },
+          "m1.bin": {
+            "content": {
+              "seed": 1799549813,
+              "size": 8192
+            },
+            "mtime": 1700000200
+          }
+        }
+      },
+      "id": "unchanged_topology-03",
+      "schema_version": 1,
+      "seed": 1785757061,
+      "source": {
+        "files": {
+          "m0.bin": {
+            "content": {
+              "seed": 1799549813,
+              "size": 8192
+            },
+            "mtime": 1700000200
+          },
+          "m1.bin": {
+            "link": "m0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "3 independent destination files with identical content/mtime must merge into one hard-link group",
+      "destination": {
+        "files": {
+          "p/m0.bin": {
+            "content": {
+              "seed": 1126899258,
+              "size": 16384
+            },
+            "mtime": 1700000300
+          },
+          "p/m1.bin": {
+            "content": {
+              "seed": 1126899258,
+              "size": 16384
+            },
+            "mtime": 1700000300
+          },
+          "p/m2.bin": {
+            "content": {
+              "seed": 1126899258,
+              "size": 16384
+            },
+            "mtime": 1700000300
+          }
+        }
+      },
+      "id": "unchanged_topology-04",
+      "schema_version": 1,
+      "seed": 639245373,
+      "source": {
+        "files": {
+          "p/m0.bin": {
+            "content": {
+              "seed": 1126899258,
+              "size": 16384
+            },
+            "mtime": 1700000300
+          },
+          "p/m1.bin": {
+            "link": "p/m0.bin"
+          },
+          "p/m2.bin": {
+            "link": "p/m0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "2 independent destination files with identical content/mtime must merge into one hard-link group",
+      "destination": {
+        "files": {
+          "m0.bin": {
+            "content": {
+              "seed": 633981649,
+              "size": 65536
+            },
+            "mtime": 1700000400
+          },
+          "m1.bin": {
+            "content": {
+              "seed": 633981649,
+              "size": 65536
+            },
+            "mtime": 1700000400
+          }
+        }
+      },
+      "id": "unchanged_topology-05",
+      "schema_version": 1,
+      "seed": 748528076,
+      "source": {
+        "files": {
+          "m0.bin": {
+            "content": {
+              "seed": 633981649,
+              "size": 65536
+            },
+            "mtime": 1700000400
+          },
+          "m1.bin": {
+            "link": "m0.bin"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "2 destination files in one hard-link group with identical content/mtime must split into independent source files",
+      "destination": {
+        "files": {
+          "s0.bin": {
+            "content": {
+              "seed": 6400,
+              "size": 2048
+            },
+            "mtime": 1700000200
+          },
+          "s1.bin": {
+            "link": "s0.bin"
+          }
+        }
+      },
+      "id": "unchanged_topology-06",
+      "schema_version": 1,
+      "seed": 1248954700,
+      "source": {
+        "files": {
+          "s0.bin": {
+            "content": {
+              "seed": 6400,
+              "size": 2048
+            },
+            "mtime": 1700000200
+          },
+          "s1.bin": {
+            "content": {
+              "seed": 6400,
+              "size": 2048
+            },
+            "mtime": 1700000200
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "3 destination files in one hard-link group with identical content/mtime must split into independent source files",
+      "destination": {
+        "files": {
+          "q/s0.bin": {
+            "content": {
+              "seed": 6437,
+              "size": 8192
+            },
+            "mtime": 1700001200
+          },
+          "q/s1.bin": {
+            "link": "q/s0.bin"
+          },
+          "q/s2.bin": {
+            "link": "q/s0.bin"
+          }
+        }
+      },
+      "id": "unchanged_topology-07",
+      "schema_version": 1,
+      "seed": 1455606849,
+      "source": {
+        "files": {
+          "q/s0.bin": {
+            "content": {
+              "seed": 6437,
+              "size": 8192
+            },
+            "mtime": 1700001200
+          },
+          "q/s1.bin": {
+            "content": {
+              "seed": 6437,
+              "size": 8192
+            },
+            "mtime": 1700001200
+          },
+          "q/s2.bin": {
+            "content": {
+              "seed": 6437,
+              "size": 8192
+            },
+            "mtime": 1700001200
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "4 destination files in one hard-link group with identical content/mtime must split into independent source files while an untouched note stays unchanged",
+      "destination": {
+        "files": {
+          "note.txt": {
+            "content": {
+              "seed": 277840167,
+              "size": 258
+            },
+            "mtime": 1700000014
+          },
+          "s0.bin": {
+            "content": {
+              "seed": 6474,
+              "size": 32768
+            },
+            "mtime": 1700002200
+          },
+          "s1.bin": {
+            "link": "s0.bin"
+          },
+          "s2.bin": {
+            "link": "s0.bin"
+          },
+          "s3.bin": {
+            "link": "s0.bin"
+          }
+        }
+      },
+      "id": "unchanged_topology-08",
+      "schema_version": 1,
+      "seed": 1314020552,
+      "source": {
+        "files": {
+          "s0.bin": {
+            "content": {
+              "seed": 6474,
+              "size": 32768
+            },
+            "mtime": 1700002200
+          },
+          "s1.bin": {
+            "content": {
+              "seed": 6474,
+              "size": 32768
+            },
+            "mtime": 1700002200
+          },
+          "s2.bin": {
+            "content": {
+              "seed": 6474,
+              "size": 32768
+            },
+            "mtime": 1700002200
+          },
+          "s3.bin": {
+            "content": {
+              "seed": 6474,
+              "size": 32768
+            },
+            "mtime": 1700002200
+          }
+        }
+      },
+      "untouched": [
+        "note.txt"
+      ]
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "2 destination files in one hard-link group with identical content/mtime must split into independent source files while an untouched note stays unchanged",
+      "destination": {
+        "files": {
+          "q/note.txt": {
+            "content": {
+              "seed": 1101251412,
+              "size": 259
+            },
+            "mtime": 1700000015
+          },
+          "q/s0.bin": {
+            "content": {
+              "seed": 6511,
+              "size": 65536
+            },
+            "mtime": 1700003200
+          },
+          "q/s1.bin": {
+            "link": "q/s0.bin"
+          }
+        }
+      },
+      "id": "unchanged_topology-09",
+      "schema_version": 1,
+      "seed": 146272763,
+      "source": {
+        "files": {
+          "q/s0.bin": {
+            "content": {
+              "seed": 6511,
+              "size": 65536
+            },
+            "mtime": 1700003200
+          },
+          "q/s1.bin": {
+            "content": {
+              "seed": 6511,
+              "size": 65536
+            },
+            "mtime": 1700003200
+          }
+        }
+      },
+      "untouched": [
+        "q/note.txt"
+      ]
+    },
+    {
+      "category": "unchanged_topology",
+      "description": "3 destination files in one hard-link group with identical content/mtime must split into independent source files while an untouched note stays unchanged",
+      "destination": {
+        "files": {
+          "note.txt": {
+            "content": {
+              "seed": 525905212,
+              "size": 260
+            },
+            "mtime": 1700000016
+          },
+          "s0.bin": {
+            "content": {
+              "seed": 6548,
+              "size": 4096
+            },
+            "mtime": 1700004200
+          },
+          "s1.bin": {
+            "link": "s0.bin"
+          },
+          "s2.bin": {
+            "link": "s0.bin"
+          }
+        }
+      },
+      "id": "unchanged_topology-10",
+      "schema_version": 1,
+      "seed": 5336301,
+      "source": {
+        "files": {
+          "s0.bin": {
+            "content": {
+              "seed": 6548,
+              "size": 4096
+            },
+            "mtime": 1700004200
+          },
+          "s1.bin": {
+            "content": {
+              "seed": 6548,
+              "size": 4096
+            },
+            "mtime": 1700004200
+          },
+          "s2.bin": {
+            "content": {
+              "seed": 6548,
+              "size": 4096
+            },
+            "mtime": 1700004200
+          }
+        }
+      },
+      "untouched": [
+        "note.txt"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with identical mtime; independent untouched keep file",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1699550110,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "content": {
+              "seed": 1253513040,
+              "size": 700
+            },
+            "mtime": 1700000077
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1908193084,
+              "size": 300
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-01",
+      "schema_version": 1,
+      "seed": 503577998,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1699550110,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1908193084,
+              "size": 300
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with source mtime +48s; independent untouched keep file",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 151237253,
+              "size": 8192
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "content": {
+              "seed": 54688280,
+              "size": 700
+            },
+            "mtime": 1700000077
+          },
+          "static.txt": {
+            "content": {
+              "seed": 633090406,
+              "size": 307
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-02",
+      "schema_version": 1,
+      "seed": 1821323815,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 151237253,
+              "size": 8192
+            },
+            "mtime": 1700000048
+          },
+          "static.txt": {
+            "content": {
+              "seed": 633090406,
+              "size": 307
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with identical mtime; extra hard link to data",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1117399328,
+              "size": 12288
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          },
+          "static.txt": {
+            "content": {
+              "seed": 434057013,
+              "size": 314
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-03",
+      "schema_version": 1,
+      "seed": 600451022,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1117399328,
+              "size": 12288
+            },
+            "mtime": 1700000000
+          },
+          "static.txt": {
+            "content": {
+              "seed": 434057013,
+              "size": 314
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with source mtime +70s; extra hard link to data",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1521876440,
+              "size": 16384
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1344230462,
+              "size": 321
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-04",
+      "schema_version": 1,
+      "seed": 460070529,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1521876440,
+              "size": 16384
+            },
+            "mtime": 1700000070
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1344230462,
+              "size": 321
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with identical mtime; extra hard link to data",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 283719993,
+              "size": 24576
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1068783307,
+              "size": 328
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-05",
+      "schema_version": 1,
+      "seed": 204118928,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 283719993,
+              "size": 24576
+            },
+            "mtime": 1700000000
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1068783307,
+              "size": 328
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with source mtime +92s; extra hard link to data",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1166881318,
+              "size": 32768
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1519050512,
+              "size": 335
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-06",
+      "schema_version": 1,
+      "seed": 483005866,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1166881318,
+              "size": 32768
+            },
+            "mtime": 1700000092
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1519050512,
+              "size": 335
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with identical mtime; extra hard link to data; unrelated untouched hard-link pair present",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1775814799,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          },
+          "pair_a.bin": {
+            "content": {
+              "seed": 51893889,
+              "size": 906
+            },
+            "mtime": 1700000030
+          },
+          "pair_b.bin": {
+            "link": "pair_a.bin"
+          },
+          "static.txt": {
+            "content": {
+              "seed": 764265121,
+              "size": 342
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-07",
+      "schema_version": 1,
+      "seed": 1579416562,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1775814799,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "static.txt": {
+            "content": {
+              "seed": 764265121,
+              "size": 342
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin",
+        "pair_a.bin",
+        "pair_b.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with source mtime +114s; extra hard link to data; unrelated untouched hard-link pair present",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1206079197,
+              "size": 8192
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          },
+          "pair_a.bin": {
+            "content": {
+              "seed": 1375695489,
+              "size": 907
+            },
+            "mtime": 1700000030
+          },
+          "pair_b.bin": {
+            "link": "pair_a.bin"
+          },
+          "static.txt": {
+            "content": {
+              "seed": 109702376,
+              "size": 349
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-08",
+      "schema_version": 1,
+      "seed": 233447609,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1206079197,
+              "size": 8192
+            },
+            "mtime": 1700000114
+          },
+          "static.txt": {
+            "content": {
+              "seed": 109702376,
+              "size": 349
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin",
+        "pair_a.bin",
+        "pair_b.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with identical mtime; extra hard link to data; unrelated untouched hard-link pair present",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 216966921,
+              "size": 20480
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          },
+          "pair_a.bin": {
+            "content": {
+              "seed": 1358059758,
+              "size": 908
+            },
+            "mtime": 1700000030
+          },
+          "pair_b.bin": {
+            "link": "pair_a.bin"
+          },
+          "static.txt": {
+            "content": {
+              "seed": 549446335,
+              "size": 356
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-09",
+      "schema_version": 1,
+      "seed": 1690409030,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 216966921,
+              "size": 20480
+            },
+            "mtime": 1700000000
+          },
+          "static.txt": {
+            "content": {
+              "seed": 549446335,
+              "size": 356
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin",
+        "pair_a.bin",
+        "pair_b.bin"
+      ]
+    },
+    {
+      "category": "unchanged_timestamps",
+      "description": "same content with source mtime +136s; extra hard link to data; unrelated untouched hard-link pair present",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1759313263,
+              "size": 65536
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          },
+          "pair_a.bin": {
+            "content": {
+              "seed": 667275244,
+              "size": 909
+            },
+            "mtime": 1700000030
+          },
+          "pair_b.bin": {
+            "link": "pair_a.bin"
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1039386749,
+              "size": 363
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "id": "unchanged_timestamps-10",
+      "schema_version": 1,
+      "seed": 2147232713,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1759313263,
+              "size": 65536
+            },
+            "mtime": 1700000136
+          },
+          "static.txt": {
+            "content": {
+              "seed": 1039386749,
+              "size": 363
+            },
+            "mtime": 1700000005
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin",
+        "pair_a.bin",
+        "pair_b.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 4096-byte file at offset 2048 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592590336,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-01",
+      "schema_version": 1,
+      "seed": 1678897654,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 2048
+                }
+              ],
+              "seed": 1592590336,
+              "size": 4096
+            },
+            "mtime": 1700000100
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 65536-byte file at offset 32768 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592590437,
+              "size": 65536
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-02",
+      "schema_version": 1,
+      "seed": 2091219731,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 32768
+                }
+              ],
+              "seed": 1592590437,
+              "size": 65536
+            },
+            "mtime": 1700000101
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 524288-byte file at offset 262144 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592590538,
+              "size": 524288
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-03",
+      "schema_version": 1,
+      "seed": 396715170,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 262144
+                }
+              ],
+              "seed": 1592590538,
+              "size": 524288
+            },
+            "mtime": 1700000102
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 1048576-byte file at offset 524288 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592590639,
+              "size": 1048576
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-04",
+      "schema_version": 1,
+      "seed": 35567152,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 524288
+                }
+              ],
+              "seed": 1592590639,
+              "size": 1048576
+            },
+            "mtime": 1700000103
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 2097152-byte file at offset 1048576 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592590740,
+              "size": 2097152
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-05",
+      "schema_version": 1,
+      "seed": 1561759946,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 1048576
+                }
+              ],
+              "seed": 1592590740,
+              "size": 2097152
+            },
+            "mtime": 1700000104
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 2097152-byte file at offset 1048576 (7 bytes); destination independent (control)",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592590841,
+              "size": 2097152
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "content": {
+              "seed": 735266015,
+              "size": 1024
+            },
+            "mtime": 1700000055
+          }
+        }
+      },
+      "id": "partial_change-06",
+      "schema_version": 1,
+      "seed": 1543672322,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 1048576
+                }
+              ],
+              "seed": 1592590841,
+              "size": 2097152
+            },
+            "mtime": 1700000105
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 4194304-byte file at offset 2097152 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592590942,
+              "size": 4194304
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-07",
+      "schema_version": 1,
+      "seed": 668019324,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 2097152
+                }
+              ],
+              "seed": 1592590942,
+              "size": 4194304
+            },
+            "mtime": 1700000106
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 8388608-byte file at offset 4194304 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592591043,
+              "size": 8388608
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-08",
+      "schema_version": 1,
+      "seed": 221074734,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 4194304
+                }
+              ],
+              "seed": 1592591043,
+              "size": 8388608
+            },
+            "mtime": 1700000107
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 8388608-byte file at offset 4194304 (7 bytes); destination independent (control)",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592591144,
+              "size": 8388608
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "content": {
+              "seed": 1402292597,
+              "size": 1024
+            },
+            "mtime": 1700000055
+          }
+        }
+      },
+      "id": "partial_change-09",
+      "schema_version": 1,
+      "seed": 539789686,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 4194304
+                }
+              ],
+              "seed": 1592591144,
+              "size": 8388608
+            },
+            "mtime": 1700000108
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "partial_change",
+      "description": "partial content change in a 8388608-byte file at offset 6291456 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592591245,
+              "size": 8388608
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-10",
+      "schema_version": 1,
+      "seed": 1094984294,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 6291456
+                }
+              ],
+              "seed": 1592591245,
+              "size": 8388608
+            },
+            "mtime": 1700000109
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "2 unrelated untouched extras (first two hard-linked)",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 452221555,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "keep_a.txt": {
+            "content": {
+              "seed": 1136394064,
+              "size": 512
+            },
+            "mtime": 1700000002
+          },
+          "keep_b.txt": {
+            "link": "keep_a.txt"
+          }
+        }
+      },
+      "id": "untouched_extras-01",
+      "schema_version": 1,
+      "seed": 715672039,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1591585571,
+              "size": 2048
+            },
+            "mtime": 1700000030
+          }
+        }
+      },
+      "untouched": [
+        "keep_a.txt",
+        "keep_b.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "3 unrelated untouched extras plus an extra hard link to changed data.bin",
+      "destination": {
+        "files": {
+          "sub/data.bin": {
+            "content": {
+              "seed": 1553703680,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "sub/data.keep": {
+            "link": "sub/data.bin"
+          },
+          "sub/keep_a.txt": {
+            "content": {
+              "seed": 1453798473,
+              "size": 513
+            },
+            "mtime": 1700000002
+          },
+          "sub/keep_b.txt": {
+            "content": {
+              "seed": 34490031,
+              "size": 632
+            },
+            "mtime": 1700000021
+          },
+          "sub/keep_c.txt": {
+            "content": {
+              "seed": 363409362,
+              "size": 663
+            },
+            "mtime": 1700000022
+          }
+        }
+      },
+      "id": "untouched_extras-02",
+      "schema_version": 1,
+      "seed": 459082068,
+      "source": {
+        "files": {
+          "sub/data.bin": {
+            "content": {
+              "seed": 1802198060,
+              "size": 4096
+            },
+            "mtime": 1700000031
+          }
+        }
+      },
+      "untouched": [
+        "sub/data.keep",
+        "sub/keep_a.txt",
+        "sub/keep_b.txt",
+        "sub/keep_c.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "4 unrelated untouched extras (first two hard-linked)",
+      "destination": {
+        "files": {
+          "deep/er/data.bin": {
+            "content": {
+              "seed": 1916782919,
+              "size": 8192
+            },
+            "mtime": 1700000000
+          },
+          "deep/er/keep_a.txt": {
+            "content": {
+              "seed": 1329065193,
+              "size": 514
+            },
+            "mtime": 1700000002
+          },
+          "deep/er/keep_b.txt": {
+            "link": "deep/er/keep_a.txt"
+          },
+          "deep/er/keep_c.txt": {
+            "content": {
+              "seed": 1132009209,
+              "size": 664
+            },
+            "mtime": 1700000022
+          },
+          "deep/er/keep_d.txt": {
+            "content": {
+              "seed": 1467130050,
+              "size": 695
+            },
+            "mtime": 1700000023
+          }
+        }
+      },
+      "id": "untouched_extras-03",
+      "schema_version": 1,
+      "seed": 1191902791,
+      "source": {
+        "files": {
+          "deep/er/data.bin": {
+            "content": {
+              "seed": 1021610278,
+              "size": 8192
+            },
+            "mtime": 1700000032
+          }
+        }
+      },
+      "untouched": [
+        "deep/er/keep_a.txt",
+        "deep/er/keep_b.txt",
+        "deep/er/keep_c.txt",
+        "deep/er/keep_d.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "2 unrelated untouched extras plus an extra hard link to changed data.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 486480996,
+              "size": 16384
+            },
+            "mtime": 1700000000
+          },
+          "data.keep": {
+            "link": "data.bin"
+          },
+          "keep_a.txt": {
+            "content": {
+              "seed": 1221600067,
+              "size": 515
+            },
+            "mtime": 1700000002
+          },
+          "keep_b.txt": {
+            "content": {
+              "seed": 838247246,
+              "size": 634
+            },
+            "mtime": 1700000021
+          }
+        }
+      },
+      "id": "untouched_extras-04",
+      "schema_version": 1,
+      "seed": 1174480196,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 546529041,
+              "size": 16384
+            },
+            "mtime": 1700000033
+          }
+        }
+      },
+      "untouched": [
+        "data.keep",
+        "keep_a.txt",
+        "keep_b.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "3 unrelated untouched extras (first two hard-linked)",
+      "destination": {
+        "files": {
+          "sub/data.bin": {
+            "content": {
+              "seed": 1940063245,
+              "size": 32768
+            },
+            "mtime": 1700000000
+          },
+          "sub/keep_a.txt": {
+            "content": {
+              "seed": 1167848857,
+              "size": 516
+            },
+            "mtime": 1700000002
+          },
+          "sub/keep_b.txt": {
+            "link": "sub/keep_a.txt"
+          },
+          "sub/keep_c.txt": {
+            "content": {
+              "seed": 1534538402,
+              "size": 666
+            },
+            "mtime": 1700000022
+          }
+        }
+      },
+      "id": "untouched_extras-05",
+      "schema_version": 1,
+      "seed": 992548057,
+      "source": {
+        "files": {
+          "sub/data.bin": {
+            "content": {
+              "seed": 375514932,
+              "size": 32768
+            },
+            "mtime": 1700000034
+          }
+        }
+      },
+      "untouched": [
+        "sub/keep_a.txt",
+        "sub/keep_b.txt",
+        "sub/keep_c.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "4 unrelated untouched extras plus an extra hard link to changed data.bin and a source-only added file",
+      "destination": {
+        "files": {
+          "deep/er/data.bin": {
+            "content": {
+              "seed": 109940651,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "deep/er/data.keep": {
+            "link": "deep/er/data.bin"
+          },
+          "deep/er/keep_a.txt": {
+            "content": {
+              "seed": 138652641,
+              "size": 517
+            },
+            "mtime": 1700000002
+          },
+          "deep/er/keep_b.txt": {
+            "content": {
+              "seed": 1689950998,
+              "size": 636
+            },
+            "mtime": 1700000021
+          },
+          "deep/er/keep_c.txt": {
+            "content": {
+              "seed": 986201583,
+              "size": 667
+            },
+            "mtime": 1700000022
+          },
+          "deep/er/keep_d.txt": {
+            "content": {
+              "seed": 182126230,
+              "size": 698
+            },
+            "mtime": 1700000023
+          }
+        }
+      },
+      "id": "untouched_extras-06",
+      "schema_version": 1,
+      "seed": 382515659,
+      "source": {
+        "files": {
+          "deep/er/data.bin": {
+            "content": {
+              "seed": 83650797,
+              "size": 2048
+            },
+            "mtime": 1700000035
+          },
+          "deep/er/new/added.bin": {
+            "content": {
+              "seed": 1131549661,
+              "size": 705
+            },
+            "mtime": 1700000075
+          }
+        }
+      },
+      "untouched": [
+        "deep/er/data.keep",
+        "deep/er/keep_a.txt",
+        "deep/er/keep_b.txt",
+        "deep/er/keep_c.txt",
+        "deep/er/keep_d.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "2 unrelated untouched extras (first two hard-linked) and a source-only added file",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 162500906,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "keep_a.txt": {
+            "content": {
+              "seed": 247848614,
+              "size": 518
+            },
+            "mtime": 1700000002
+          },
+          "keep_b.txt": {
+            "link": "keep_a.txt"
+          }
+        }
+      },
+      "id": "untouched_extras-07",
+      "schema_version": 1,
+      "seed": 1888989792,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 533893570,
+              "size": 4096
+            },
+            "mtime": 1700000036
+          },
+          "new/added.bin": {
+            "content": {
+              "seed": 1237083559,
+              "size": 706
+            },
+            "mtime": 1700000076
+          }
+        }
+      },
+      "untouched": [
+        "keep_a.txt",
+        "keep_b.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "3 unrelated untouched extras plus an extra hard link to changed data.bin and a source-only added file",
+      "destination": {
+        "files": {
+          "sub/data.bin": {
+            "content": {
+              "seed": 1190459809,
+              "size": 8192
+            },
+            "mtime": 1700000000
+          },
+          "sub/data.keep": {
+            "link": "sub/data.bin"
+          },
+          "sub/keep_a.txt": {
+            "content": {
+              "seed": 1551514134,
+              "size": 519
+            },
+            "mtime": 1700000002
+          },
+          "sub/keep_b.txt": {
+            "content": {
+              "seed": 882548428,
+              "size": 638
+            },
+            "mtime": 1700000021
+          },
+          "sub/keep_c.txt": {
+            "content": {
+              "seed": 1672891207,
+              "size": 669
+            },
+            "mtime": 1700000022
+          }
+        }
+      },
+      "id": "untouched_extras-08",
+      "schema_version": 1,
+      "seed": 1995794072,
+      "source": {
+        "files": {
+          "sub/data.bin": {
+            "content": {
+              "seed": 974095472,
+              "size": 8192
+            },
+            "mtime": 1700000037
+          },
+          "sub/new/added.bin": {
+            "content": {
+              "seed": 1380267268,
+              "size": 707
+            },
+            "mtime": 1700000077
+          }
+        }
+      },
+      "untouched": [
+        "sub/data.keep",
+        "sub/keep_a.txt",
+        "sub/keep_b.txt",
+        "sub/keep_c.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "4 unrelated untouched extras (first two hard-linked) and a source-only added file",
+      "destination": {
+        "files": {
+          "deep/er/data.bin": {
+            "content": {
+              "seed": 696946164,
+              "size": 16384
+            },
+            "mtime": 1700000000
+          },
+          "deep/er/keep_a.txt": {
+            "content": {
+              "seed": 332101334,
+              "size": 520
+            },
+            "mtime": 1700000002
+          },
+          "deep/er/keep_b.txt": {
+            "link": "deep/er/keep_a.txt"
+          },
+          "deep/er/keep_c.txt": {
+            "content": {
+              "seed": 185863247,
+              "size": 670
+            },
+            "mtime": 1700000022
+          },
+          "deep/er/keep_d.txt": {
+            "content": {
+              "seed": 230260292,
+              "size": 701
+            },
+            "mtime": 1700000023
+          }
+        }
+      },
+      "id": "untouched_extras-09",
+      "schema_version": 1,
+      "seed": 971580208,
+      "source": {
+        "files": {
+          "deep/er/data.bin": {
+            "content": {
+              "seed": 1636182514,
+              "size": 16384
+            },
+            "mtime": 1700000038
+          },
+          "deep/er/new/added.bin": {
+            "content": {
+              "seed": 1942333460,
+              "size": 708
+            },
+            "mtime": 1700000078
+          }
+        }
+      },
+      "untouched": [
+        "deep/er/keep_a.txt",
+        "deep/er/keep_b.txt",
+        "deep/er/keep_c.txt",
+        "deep/er/keep_d.txt"
+      ]
+    },
+    {
+      "category": "untouched_extras",
+      "description": "2 unrelated untouched extras plus an extra hard link to changed data.bin and a source-only added file",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 515320734,
+              "size": 32768
+            },
+            "mtime": 1700000000
+          },
+          "data.keep": {
+            "link": "data.bin"
+          },
+          "keep_a.txt": {
+            "content": {
+              "seed": 677408363,
+              "size": 521
+            },
+            "mtime": 1700000002
+          },
+          "keep_b.txt": {
+            "content": {
+              "seed": 1501857315,
+              "size": 640
+            },
+            "mtime": 1700000021
+          }
+        }
+      },
+      "id": "untouched_extras-10",
+      "schema_version": 1,
+      "seed": 1405596669,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1384140024,
+              "size": 32768
+            },
+            "mtime": 1700000039
+          },
+          "new/added.bin": {
+            "content": {
+              "seed": 1415609309,
+              "size": 709
+            },
+            "mtime": 1700000079
+          }
+        }
+      },
+      "untouched": [
+        "data.keep",
+        "keep_a.txt",
+        "keep_b.txt"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['a.bin', 'b.bin', 'keep1.bin'] must split into 2 independent source files while 1 untouched extra(s) keep the old content",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1262398040,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          },
+          "keep1.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-01",
+      "schema_version": 1,
+      "seed": 1789741828,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 2055822541,
+              "size": 6144
+            },
+            "mtime": 1700000040
+          },
+          "b.bin": {
+            "content": {
+              "seed": 708903073,
+              "size": 3133
+            },
+            "mtime": 1700000041
+          }
+        }
+      },
+      "untouched": [
+        "keep1.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['tree/a.bin', 'tree/b.bin', 'tree/keep1.bin', 'tree/keep2.bin'] must split into 2 independent source files while 2 untouched extra(s) keep the old content",
+      "destination": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 1844571468,
+              "size": 1024
+            },
+            "mtime": 1700000000
+          },
+          "tree/b.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep1.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep2.bin": {
+            "link": "tree/a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-02",
+      "schema_version": 1,
+      "seed": 165120493,
+      "source": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 960931170,
+              "size": 3072
+            },
+            "mtime": 1700000041
+          },
+          "tree/b.bin": {
+            "content": {
+              "seed": 2065653581,
+              "size": 829
+            },
+            "mtime": 1700000042
+          }
+        }
+      },
+      "untouched": [
+        "tree/keep1.bin",
+        "tree/keep2.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['a.bin', 'b.bin', 'keep1.bin'] must split into 2 independent source files while 1 untouched extra(s) keep the old content",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1687236195,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          },
+          "keep1.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-03",
+      "schema_version": 1,
+      "seed": 268011572,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1713649590,
+              "size": 6144
+            },
+            "mtime": 1700000042
+          },
+          "b.bin": {
+            "content": {
+              "seed": 1830792935,
+              "size": 3133
+            },
+            "mtime": 1700000043
+          }
+        }
+      },
+      "untouched": [
+        "keep1.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['tree/a.bin', 'tree/b.bin', 'tree/keep1.bin', 'tree/keep2.bin'] must split into 2 independent source files while 2 untouched extra(s) keep the old content (a.bin already matches)",
+      "destination": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 847189913,
+              "size": 1024
+            },
+            "mtime": 1700000000
+          },
+          "tree/b.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep1.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep2.bin": {
+            "link": "tree/a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-04",
+      "schema_version": 1,
+      "seed": 581324388,
+      "source": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 847189913,
+              "size": 1024
+            },
+            "mtime": 1700000000
+          },
+          "tree/b.bin": {
+            "content": {
+              "seed": 1499561208,
+              "size": 1597
+            },
+            "mtime": 1700000044
+          }
+        }
+      },
+      "untouched": [
+        "tree/keep1.bin",
+        "tree/keep2.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['a.bin', 'b.bin', 'keep1.bin'] must split into 2 independent source files while 1 untouched extra(s) keep the old content",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1013211423,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          },
+          "keep1.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-05",
+      "schema_version": 1,
+      "seed": 384192226,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 522666234,
+              "size": 6144
+            },
+            "mtime": 1700000044
+          },
+          "b.bin": {
+            "content": {
+              "seed": 1060729558,
+              "size": 6205
+            },
+            "mtime": 1700000045
+          }
+        }
+      },
+      "untouched": [
+        "keep1.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['tree/a.bin', 'tree/b.bin', 'tree/keep1.bin', 'tree/keep2.bin'] must split into 2 independent source files while 2 untouched extra(s) keep the old content",
+      "destination": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 1229052250,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "tree/b.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep1.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep2.bin": {
+            "link": "tree/a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-06",
+      "schema_version": 1,
+      "seed": 4794942,
+      "source": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 434023049,
+              "size": 768
+            },
+            "mtime": 1700000045
+          },
+          "tree/b.bin": {
+            "content": {
+              "seed": 27316749,
+              "size": 6205
+            },
+            "mtime": 1700000046
+          }
+        }
+      },
+      "untouched": [
+        "tree/keep1.bin",
+        "tree/keep2.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['a.bin', 'b.bin', 'c.bin', 'keep1.bin'] must split into 3 independent source files while 1 untouched extra(s) keep the old content",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1610120187,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          },
+          "c.bin": {
+            "link": "a.bin"
+          },
+          "keep1.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-07",
+      "schema_version": 1,
+      "seed": 460465564,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 1858532934,
+              "size": 3072
+            },
+            "mtime": 1700000046
+          },
+          "b.bin": {
+            "content": {
+              "seed": 527489140,
+              "size": 829
+            },
+            "mtime": 1700000047
+          },
+          "c.bin": {
+            "content": {
+              "seed": 903148804,
+              "size": 6266
+            },
+            "mtime": 1700000048
+          }
+        }
+      },
+      "untouched": [
+        "keep1.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['tree/a.bin', 'tree/b.bin', 'tree/c.bin', 'tree/keep1.bin', 'tree/keep2.bin'] must split into 3 independent source files while 2 untouched extra(s) keep the old content (a.bin already matches)",
+      "destination": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 483560318,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "tree/b.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/c.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep1.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep2.bin": {
+            "link": "tree/a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-08",
+      "schema_version": 1,
+      "seed": 1102145728,
+      "source": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 483560318,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "tree/b.bin": {
+            "content": {
+              "seed": 1379909190,
+              "size": 3133
+            },
+            "mtime": 1700000048
+          },
+          "tree/c.bin": {
+            "content": {
+              "seed": 1489484738,
+              "size": 6266
+            },
+            "mtime": 1700000049
+          }
+        }
+      },
+      "untouched": [
+        "tree/keep1.bin",
+        "tree/keep2.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['a.bin', 'b.bin', 'c.bin', 'keep1.bin'] must split into 3 independent source files while 1 untouched extra(s) keep the old content",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 213689096,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          },
+          "c.bin": {
+            "link": "a.bin"
+          },
+          "keep1.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-09",
+      "schema_version": 1,
+      "seed": 1769618679,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 976462208,
+              "size": 1536
+            },
+            "mtime": 1700000048
+          },
+          "b.bin": {
+            "content": {
+              "seed": 463328006,
+              "size": 6205
+            },
+            "mtime": 1700000049
+          },
+          "c.bin": {
+            "content": {
+              "seed": 2101992552,
+              "size": 3194
+            },
+            "mtime": 1700000050
+          }
+        }
+      },
+      "untouched": [
+        "keep1.bin"
+      ]
+    },
+    {
+      "category": "split_with_extra_link",
+      "description": "destination hard-link group ['tree/a.bin', 'tree/b.bin', 'tree/c.bin', 'tree/keep1.bin', 'tree/keep2.bin'] must split into 3 independent source files while 2 untouched extra(s) keep the old content",
+      "destination": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 1825619842,
+              "size": 1024
+            },
+            "mtime": 1700000000
+          },
+          "tree/b.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/c.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep1.bin": {
+            "link": "tree/a.bin"
+          },
+          "tree/keep2.bin": {
+            "link": "tree/a.bin"
+          }
+        }
+      },
+      "id": "split_with_extra_link-10",
+      "schema_version": 1,
+      "seed": 1804513917,
+      "source": {
+        "files": {
+          "tree/a.bin": {
+            "content": {
+              "seed": 1275394156,
+              "size": 768
+            },
+            "mtime": 1700000049
+          },
+          "tree/b.bin": {
+            "content": {
+              "seed": 1048138159,
+              "size": 3133
+            },
+            "mtime": 1700000050
+          },
+          "tree/c.bin": {
+            "content": {
+              "seed": 1647313560,
+              "size": 1658
+            },
+            "mtime": 1700000051
+          }
+        }
+      },
+      "untouched": [
+        "tree/keep1.bin",
+        "tree/keep2.bin"
+      ]
+    },
+    {
+      "category": "group_transforms",
+      "description": "3-link destination group must become a linked pair plus an independent file",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1217854693,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "link": "a"
+          }
+        }
+      },
+      "id": "group_transforms-01",
+      "schema_version": 1,
+      "seed": 1729613494,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 735864239,
+              "size": 2058
+            },
+            "mtime": 1700000500
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "content": {
+              "seed": 548627629,
+              "size": 2068
+            },
+            "mtime": 1700000501
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "independent destination file must join a restored hard-link group",
+      "destination": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 1472344036,
+              "size": 2305
+            },
+            "mtime": 1700000000
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "content": {
+              "seed": 1818501888,
+              "size": 2310
+            },
+            "mtime": 1700000001
+          }
+        }
+      },
+      "id": "group_transforms-02",
+      "schema_version": 1,
+      "seed": 1973910134,
+      "source": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 98116286,
+              "size": 2345
+            },
+            "mtime": 1700000501
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "link": "g/a"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "identical content/mtime: 3-link destination group must become a linked pair plus independent c",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 156617627,
+              "size": 2562
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "link": "a"
+          }
+        }
+      },
+      "id": "group_transforms-03",
+      "schema_version": 1,
+      "seed": 698996149,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 156617627,
+              "size": 2562
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "content": {
+              "seed": 156617627,
+              "size": 2562
+            },
+            "mtime": 1700000000
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "3-link destination group must be re-paired into {a,c} linked plus independent b",
+      "destination": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 483342243,
+              "size": 2819
+            },
+            "mtime": 1700000000
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "link": "g/a"
+          }
+        }
+      },
+      "id": "group_transforms-04",
+      "schema_version": 1,
+      "seed": 81281068,
+      "source": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 2081008475,
+              "size": 2849
+            },
+            "mtime": 1700000503
+          },
+          "g/b": {
+            "content": {
+              "seed": 2089660112,
+              "size": 2879
+            },
+            "mtime": 1700000505
+          },
+          "g/c": {
+            "link": "g/a"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "two destination pairs must be re-paired into {a,c} and {b,d}",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 59495205,
+              "size": 3076
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "content": {
+              "seed": 461048589,
+              "size": 3087
+            },
+            "mtime": 1700000001
+          },
+          "d": {
+            "link": "c"
+          }
+        }
+      },
+      "id": "group_transforms-05",
+      "schema_version": 1,
+      "seed": 261438257,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 2047635616,
+              "size": 3096
+            },
+            "mtime": 1700000504
+          },
+          "b": {
+            "content": {
+              "seed": 2047635616,
+              "size": 3096
+            },
+            "mtime": 1700000504
+          },
+          "c": {
+            "link": "a"
+          },
+          "d": {
+            "link": "b"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "4-link destination group must split into two linked pairs",
+      "destination": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 171300950,
+              "size": 3333
+            },
+            "mtime": 1700000000
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "link": "g/a"
+          },
+          "g/d": {
+            "link": "g/a"
+          }
+        }
+      },
+      "id": "group_transforms-06",
+      "schema_version": 1,
+      "seed": 1880406806,
+      "source": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 375164073,
+              "size": 3353
+            },
+            "mtime": 1700000505
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "content": {
+              "seed": 964005920,
+              "size": 3363
+            },
+            "mtime": 1700000506
+          },
+          "g/d": {
+            "link": "g/c"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "one destination pair must absorb c while d becomes independent",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1725976603,
+              "size": 3590
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "content": {
+              "seed": 76896757,
+              "size": 3601
+            },
+            "mtime": 1700000001
+          },
+          "d": {
+            "link": "c"
+          }
+        }
+      },
+      "id": "group_transforms-07",
+      "schema_version": 1,
+      "seed": 1503897990,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1454010689,
+              "size": 3610
+            },
+            "mtime": 1700000506
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "link": "a"
+          },
+          "d": {
+            "content": {
+              "seed": 76896757,
+              "size": 3623
+            },
+            "mtime": 1700000509
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "identical topology and content in source and destination (no-op restore)",
+      "destination": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 1205061031,
+              "size": 3847
+            },
+            "mtime": 1700000000
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "link": "g/a"
+          }
+        }
+      },
+      "id": "group_transforms-08",
+      "schema_version": 1,
+      "seed": 1233012298,
+      "source": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 1205061031,
+              "size": 3847
+            },
+            "mtime": 1700000000
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "link": "g/a"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "identical content/mtime: independent c must join existing linked a,b",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1486716058,
+              "size": 4104
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "content": {
+              "seed": 1486716058,
+              "size": 4104
+            },
+            "mtime": 1700000000
+          }
+        }
+      },
+      "id": "group_transforms-09",
+      "schema_version": 1,
+      "seed": 87216289,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1486716058,
+              "size": 4104
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "link": "a"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "group_transforms",
+      "description": "linked a,b get new content while unchanged c must split from the old group",
+      "destination": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 507378753,
+              "size": 4361
+            },
+            "mtime": 1700000000
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "link": "g/a"
+          }
+        }
+      },
+      "id": "group_transforms-10",
+      "schema_version": 1,
+      "seed": 1648752230,
+      "source": {
+        "files": {
+          "g/a": {
+            "content": {
+              "seed": 1020706738,
+              "size": 4381
+            },
+            "mtime": 1700000509
+          },
+          "g/b": {
+            "link": "g/a"
+          },
+          "g/c": {
+            "content": {
+              "seed": 507378753,
+              "size": 4361
+            },
+            "mtime": 1700000000
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "linked destination pair gets two distinct new files",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 47794678,
+              "size": 1024
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          }
+        }
+      },
+      "id": "content_swap-01",
+      "schema_version": 1,
+      "seed": 657769155,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 651165815,
+              "size": 1025
+            },
+            "mtime": 1700000011
+          },
+          "b": {
+            "content": {
+              "seed": 567427031,
+              "size": 1026
+            },
+            "mtime": 1700000012
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "independent destination pair merges into one changed hard-link group",
+      "destination": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 1027206577,
+              "size": 1155
+            },
+            "mtime": 1700000000
+          },
+          "sw/b": {
+            "content": {
+              "seed": 1130754261,
+              "size": 1158
+            },
+            "mtime": 1700000001
+          }
+        }
+      },
+      "id": "content_swap-02",
+      "schema_version": 1,
+      "seed": 1069961032,
+      "source": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 2101336882,
+              "size": 1165
+            },
+            "mtime": 1700000020
+          },
+          "sw/b": {
+            "link": "sw/a"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "3-link destination group becomes three independent changed files",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 2016117013,
+              "size": 1286
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "link": "a"
+          }
+        }
+      },
+      "id": "content_swap-03",
+      "schema_version": 1,
+      "seed": 154864267,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1517603496,
+              "size": 1296
+            },
+            "mtime": 1700000020
+          },
+          "b": {
+            "content": {
+              "seed": 705577088,
+              "size": 1297
+            },
+            "mtime": 1700000021
+          },
+          "c": {
+            "content": {
+              "seed": 1477457486,
+              "size": 1298
+            },
+            "mtime": 1700000022
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "three independent destination files merge into one changed group",
+      "destination": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 1156263983,
+              "size": 1417
+            },
+            "mtime": 1700000000
+          },
+          "sw/b": {
+            "content": {
+              "seed": 475135052,
+              "size": 1420
+            },
+            "mtime": 1700000001
+          },
+          "sw/c": {
+            "content": {
+              "seed": 318711389,
+              "size": 1421
+            },
+            "mtime": 1700000002
+          }
+        }
+      },
+      "id": "content_swap-04",
+      "schema_version": 1,
+      "seed": 2023829416,
+      "source": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 1755063636,
+              "size": 1429
+            },
+            "mtime": 1700000030
+          },
+          "sw/b": {
+            "link": "sw/a"
+          },
+          "sw/c": {
+            "link": "sw/a"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "linked destination pair: a changes, b already matches old content and must split",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1274474776,
+              "size": 1548
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          }
+        }
+      },
+      "id": "content_swap-05",
+      "schema_version": 1,
+      "seed": 259015079,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 334458476,
+              "size": 1553
+            },
+            "mtime": 1700000030
+          },
+          "b": {
+            "content": {
+              "seed": 1274474776,
+              "size": 1548
+            },
+            "mtime": 1700000000
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "three independent destination files (nested prefix) merge into one changed group",
+      "destination": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 276192863,
+              "size": 1679
+            },
+            "mtime": 1700000000
+          },
+          "sw/b": {
+            "content": {
+              "seed": 579750123,
+              "size": 1682
+            },
+            "mtime": 1700000001
+          },
+          "sw/c": {
+            "content": {
+              "seed": 1472950802,
+              "size": 1683
+            },
+            "mtime": 1700000002
+          }
+        }
+      },
+      "id": "content_swap-06",
+      "schema_version": 1,
+      "seed": 892022138,
+      "source": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 95522003,
+              "size": 1692
+            },
+            "mtime": 1700000031
+          },
+          "sw/b": {
+            "link": "sw/a"
+          },
+          "sw/c": {
+            "link": "sw/a"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "3-link destination group: unchanged a must split from changed b and c",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1608486119,
+              "size": 1810
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "link": "a"
+          }
+        }
+      },
+      "id": "content_swap-07",
+      "schema_version": 1,
+      "seed": 33635444,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1608486119,
+              "size": 1810
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "content": {
+              "seed": 337997542,
+              "size": 1816
+            },
+            "mtime": 1700000040
+          },
+          "c": {
+            "content": {
+              "seed": 962628060,
+              "size": 1817
+            },
+            "mtime": 1700000041
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "independent destination pair where a matches target; both must merge into one inode",
+      "destination": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 1841170289,
+              "size": 1941
+            },
+            "mtime": 1700000000
+          },
+          "sw/b": {
+            "content": {
+              "seed": 93570555,
+              "size": 1944
+            },
+            "mtime": 1700000001
+          }
+        }
+      },
+      "id": "content_swap-08",
+      "schema_version": 1,
+      "seed": 554081969,
+      "source": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 1841170289,
+              "size": 1941
+            },
+            "mtime": 1700000000
+          },
+          "sw/b": {
+            "content": {
+              "seed": 1841170289,
+              "size": 1941
+            },
+            "mtime": 1700000000
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "3-link destination group: changed a and b split while unchanged c stays on old inode",
+      "destination": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 1158399857,
+              "size": 2072
+            },
+            "mtime": 1700000000
+          },
+          "b": {
+            "link": "a"
+          },
+          "c": {
+            "link": "a"
+          }
+        }
+      },
+      "id": "content_swap-09",
+      "schema_version": 1,
+      "seed": 1859312719,
+      "source": {
+        "files": {
+          "a": {
+            "content": {
+              "seed": 565449265,
+              "size": 2080
+            },
+            "mtime": 1700000050
+          },
+          "b": {
+            "content": {
+              "seed": 10975475,
+              "size": 2081
+            },
+            "mtime": 1700000051
+          },
+          "c": {
+            "content": {
+              "seed": 1158399857,
+              "size": 2072
+            },
+            "mtime": 1700000000
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "content_swap",
+      "description": "3 independent destination files must become linked {a,c} plus independent changed b",
+      "destination": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 56251275,
+              "size": 2203
+            },
+            "mtime": 1700000000
+          },
+          "sw/b": {
+            "content": {
+              "seed": 56251275,
+              "size": 2203
+            },
+            "mtime": 1700000000
+          },
+          "sw/c": {
+            "content": {
+              "seed": 56251275,
+              "size": 2203
+            },
+            "mtime": 1700000000
+          }
+        }
+      },
+      "id": "content_swap-10",
+      "schema_version": 1,
+      "seed": 2033440211,
+      "source": {
+        "files": {
+          "sw/a": {
+            "content": {
+              "seed": 389526188,
+              "size": 2217
+            },
+            "mtime": 1700000033
+          },
+          "sw/b": {
+            "content": {
+              "seed": 1554493175,
+              "size": 2218
+            },
+            "mtime": 1700000034
+          },
+          "sw/c": {
+            "link": "sw/a"
+          }
+        }
+      },
+      "untouched": []
+    },
+    {
+      "category": "mixed_nested",
+      "description": "nested cross-group split/merge with an extra destination link to changed e.bin",
+      "destination": {
+        "files": {
+          "etc/a.conf": {
+            "content": {
+              "seed": 768585036,
+              "size": 3000
+            },
+            "mtime": 1700000000
+          },
+          "etc/b.conf": {
+            "content": {
+              "seed": 741327718,
+              "size": 3007
+            },
+            "mtime": 1700000001
+          },
+          "srv/e.bin": {
+            "content": {
+              "seed": 486373245,
+              "size": 3014
+            },
+            "mtime": 1700000002
+          },
+          "srv/keep.bin": {
+            "link": "srv/e.bin"
+          },
+          "var/c.dat": {
+            "link": "etc/a.conf"
+          },
+          "var/data/d.dat": {
+            "link": "etc/b.conf"
+          }
+        }
+      },
+      "id": "mixed_nested-01",
+      "schema_version": 1,
+      "seed": 552614493,
+      "source": {
+        "files": {
+          "etc/a.conf": {
+            "content": {
+              "seed": 1245827287,
+              "size": 3021
+            },
+            "mtime": 1700000700
+          },
+          "etc/b.conf": {
+            "link": "etc/a.conf"
+          },
+          "srv/e.bin": {
+            "content": {
+              "seed": 462065176,
+              "size": 3035
+            },
+            "mtime": 1700000702
+          },
+          "var/c.dat": {
+            "content": {
+              "seed": 56766203,
+              "size": 3028
+            },
+            "mtime": 1700000701
+          },
+          "var/data/d.dat": {
+            "link": "var/c.dat"
+          }
+        }
+      },
+      "untouched": [
+        "srv/keep.bin"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "nested merge of a,b,c with extra keep link broken plus split where e is unchanged",
+      "destination": {
+        "files": {
+          "aa": {
+            "content": {
+              "seed": 1154524282,
+              "size": 3213
+            },
+            "mtime": 1700000000
+          },
+          "bb": {
+            "content": {
+              "seed": 1125171271,
+              "size": 3213
+            },
+            "mtime": 1700000000
+          },
+          "cc": {
+            "content": {
+              "seed": 210446224,
+              "size": 3213
+            },
+            "mtime": 1700000000
+          },
+          "keep": {
+            "link": "aa"
+          },
+          "sub/dd": {
+            "content": {
+              "seed": 1418147377,
+              "size": 3226
+            },
+            "mtime": 1700000003
+          },
+          "sub/ee": {
+            "link": "sub/dd"
+          }
+        }
+      },
+      "id": "mixed_nested-02",
+      "schema_version": 1,
+      "seed": 27228601,
+      "source": {
+        "files": {
+          "aa": {
+            "content": {
+              "seed": 1623584615,
+              "size": 3251
+            },
+            "mtime": 1700000703
+          },
+          "bb": {
+            "link": "aa"
+          },
+          "cc": {
+            "link": "aa"
+          },
+          "sub/dd": {
+            "content": {
+              "seed": 659960175,
+              "size": 3256
+            },
+            "mtime": 1700000704
+          },
+          "sub/ee": {
+            "content": {
+              "seed": 1418147377,
+              "size": 3226
+            },
+            "mtime": 1700000003
+          }
+        }
+      },
+      "untouched": [
+        "keep"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "nested split/merge with extras linked to a and changed e",
+      "destination": {
+        "files": {
+          "e": {
+            "content": {
+              "seed": 1077321783,
+              "size": 3428
+            },
+            "mtime": 1700000003
+          },
+          "keep1": {
+            "link": "x/a"
+          },
+          "keep2": {
+            "link": "e"
+          },
+          "sub/c": {
+            "content": {
+              "seed": 1220230330,
+              "size": 3426
+            },
+            "mtime": 1700000001
+          },
+          "sub/d": {
+            "content": {
+              "seed": 474183407,
+              "size": 3427
+            },
+            "mtime": 1700000002
+          },
+          "x/a": {
+            "content": {
+              "seed": 1566208287,
+              "size": 3425
+            },
+            "mtime": 1700000000
+          },
+          "x/b": {
+            "link": "x/a"
+          }
+        }
+      },
+      "id": "mixed_nested-03",
+      "schema_version": 1,
+      "seed": 1488574978,
+      "source": {
+        "files": {
+          "e": {
+            "content": {
+              "seed": 562092972,
+              "size": 3454
+            },
+            "mtime": 1700000708
+          },
+          "sub/c": {
+            "content": {
+              "seed": 644437513,
+              "size": 3453
+            },
+            "mtime": 1700000707
+          },
+          "sub/d": {
+            "link": "sub/c"
+          },
+          "x/a": {
+            "content": {
+              "seed": 846035287,
+              "size": 3452
+            },
+            "mtime": 1700000706
+          },
+          "x/b": {
+            "link": "x/a"
+          }
+        }
+      },
+      "untouched": [
+        "keep1",
+        "keep2"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "combined unchanged-content merge (a,b) and split (c,d) in one fixture",
+      "destination": {
+        "files": {
+          "m/a": {
+            "content": {
+              "seed": 320538555,
+              "size": 3683
+            },
+            "mtime": 1700000709
+          },
+          "m/b": {
+            "link": "m/a"
+          },
+          "m/c": {
+            "content": {
+              "seed": 7739,
+              "size": 3693
+            },
+            "mtime": 1700000710
+          },
+          "m/d": {
+            "content": {
+              "seed": 7739,
+              "size": 3693
+            },
+            "mtime": 1700000710
+          },
+          "m/note.txt": {
+            "content": {
+              "seed": 339656764,
+              "size": 500
+            },
+            "mtime": 1700000008
+          }
+        }
+      },
+      "id": "mixed_nested-04",
+      "schema_version": 1,
+      "seed": 1044358079,
+      "source": {
+        "files": {
+          "m/a": {
+            "content": {
+              "seed": 320538555,
+              "size": 3683
+            },
+            "mtime": 1700000709
+          },
+          "m/b": {
+            "content": {
+              "seed": 320538555,
+              "size": 3683
+            },
+            "mtime": 1700000709
+          },
+          "m/c": {
+            "content": {
+              "seed": 7739,
+              "size": 3693
+            },
+            "mtime": 1700000710
+          },
+          "m/d": {
+            "link": "m/c"
+          }
+        }
+      },
+      "untouched": [
+        "m/note.txt"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "nested re-pair {a,c,e}/{b,d} -> {a,b}/{c,d,e} with extra keep link to changed f",
+      "destination": {
+        "files": {
+          "t/a": {
+            "content": {
+              "seed": 931670159,
+              "size": 3845
+            },
+            "mtime": 1700000000
+          },
+          "t/b": {
+            "content": {
+              "seed": 1877967824,
+              "size": 3846
+            },
+            "mtime": 1700000001
+          },
+          "t/c": {
+            "link": "t/a"
+          },
+          "t/d": {
+            "link": "t/b"
+          },
+          "t/e": {
+            "link": "t/a"
+          },
+          "t/f": {
+            "content": {
+              "seed": 227435673,
+              "size": 3847
+            },
+            "mtime": 1700000002
+          },
+          "t/keep": {
+            "link": "t/f"
+          }
+        }
+      },
+      "id": "mixed_nested-05",
+      "schema_version": 1,
+      "seed": 1604518534,
+      "source": {
+        "files": {
+          "t/a": {
+            "content": {
+              "seed": 910163198,
+              "size": 3914
+            },
+            "mtime": 1700000712
+          },
+          "t/b": {
+            "link": "t/a"
+          },
+          "t/c": {
+            "content": {
+              "seed": 475535581,
+              "size": 3915
+            },
+            "mtime": 1700000713
+          },
+          "t/d": {
+            "link": "t/c"
+          },
+          "t/e": {
+            "link": "t/c"
+          },
+          "t/f": {
+            "content": {
+              "seed": 1765601170,
+              "size": 3916
+            },
+            "mtime": 1700000714
+          }
+        }
+      },
+      "untouched": [
+        "t/keep"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "nested cross-group split/merge with an unchanged extra-linked file and untouched note",
+      "destination": {
+        "files": {
+          "mix/etc/a.conf": {
+            "content": {
+              "seed": 1538526850,
+              "size": 4055
+            },
+            "mtime": 1700000000
+          },
+          "mix/etc/b.conf": {
+            "content": {
+              "seed": 352299332,
+              "size": 4062
+            },
+            "mtime": 1700000001
+          },
+          "mix/etc/note.txt": {
+            "content": {
+              "seed": 63102690,
+              "size": 321
+            },
+            "mtime": 1700000009
+          },
+          "mix/srv/e.bin": {
+            "content": {
+              "seed": 1426009139,
+              "size": 4069
+            },
+            "mtime": 1700000002
+          },
+          "mix/srv/keep.bin": {
+            "link": "mix/srv/e.bin"
+          },
+          "mix/var/c.dat": {
+            "link": "mix/etc/a.conf"
+          },
+          "mix/var/data/d.dat": {
+            "link": "mix/etc/b.conf"
+          }
+        }
+      },
+      "id": "mixed_nested-06",
+      "schema_version": 1,
+      "seed": 999843479,
+      "source": {
+        "files": {
+          "mix/etc/a.conf": {
+            "content": {
+              "seed": 1642581687,
+              "size": 4076
+            },
+            "mtime": 1700000715
+          },
+          "mix/etc/b.conf": {
+            "link": "mix/etc/a.conf"
+          },
+          "mix/srv/e.bin": {
+            "content": {
+              "seed": 1426009139,
+              "size": 4069
+            },
+            "mtime": 1700000002
+          },
+          "mix/var/c.dat": {
+            "content": {
+              "seed": 457416418,
+              "size": 4083
+            },
+            "mtime": 1700000716
+          },
+          "mix/var/data/d.dat": {
+            "link": "mix/var/c.dat"
+          }
+        }
+      },
+      "untouched": [
+        "mix/etc/note.txt",
+        "mix/srv/keep.bin"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "nested merge of a,b,c with keep link broken plus split of unchanged d,e",
+      "destination": {
+        "files": {
+          "mix/aa": {
+            "content": {
+              "seed": 493843212,
+              "size": 4272
+            },
+            "mtime": 1700000000
+          },
+          "mix/bb": {
+            "content": {
+              "seed": 147903536,
+              "size": 4272
+            },
+            "mtime": 1700000000
+          },
+          "mix/cc": {
+            "content": {
+              "seed": 730515881,
+              "size": 4272
+            },
+            "mtime": 1700000000
+          },
+          "mix/keep": {
+            "link": "mix/aa"
+          },
+          "mix/sub/dd": {
+            "content": {
+              "seed": 938030034,
+              "size": 4281
+            },
+            "mtime": 1700000003
+          },
+          "mix/sub/ee": {
+            "link": "mix/sub/dd"
+          }
+        }
+      },
+      "id": "mixed_nested-07",
+      "schema_version": 1,
+      "seed": 998956853,
+      "source": {
+        "files": {
+          "mix/aa": {
+            "content": {
+              "seed": 1973645176,
+              "size": 4306
+            },
+            "mtime": 1700000718
+          },
+          "mix/bb": {
+            "link": "mix/aa"
+          },
+          "mix/cc": {
+            "link": "mix/aa"
+          },
+          "mix/sub/dd": {
+            "content": {
+              "seed": 938030034,
+              "size": 4281
+            },
+            "mtime": 1700000003
+          },
+          "mix/sub/ee": {
+            "content": {
+              "seed": 938030034,
+              "size": 4281
+            },
+            "mtime": 1700000003
+          }
+        }
+      },
+      "untouched": [
+        "mix/keep"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "nested split/merge with extras linked to a and unchanged e",
+      "destination": {
+        "files": {
+          "mix/e": {
+            "content": {
+              "seed": 1178753829,
+              "size": 4483
+            },
+            "mtime": 1700000003
+          },
+          "mix/keep1": {
+            "link": "mix/x/a"
+          },
+          "mix/keep2": {
+            "link": "mix/e"
+          },
+          "mix/sub/c": {
+            "content": {
+              "seed": 989325730,
+              "size": 4481
+            },
+            "mtime": 1700000001
+          },
+          "mix/sub/d": {
+            "content": {
+              "seed": 832105751,
+              "size": 4482
+            },
+            "mtime": 1700000002
+          },
+          "mix/x/a": {
+            "content": {
+              "seed": 1537670661,
+              "size": 4480
+            },
+            "mtime": 1700000000
+          },
+          "mix/x/b": {
+            "link": "mix/x/a"
+          }
+        }
+      },
+      "id": "mixed_nested-08",
+      "schema_version": 1,
+      "seed": 561460802,
+      "source": {
+        "files": {
+          "mix/e": {
+            "content": {
+              "seed": 1178753829,
+              "size": 4483
+            },
+            "mtime": 1700000003
+          },
+          "mix/sub/c": {
+            "content": {
+              "seed": 139072985,
+              "size": 4508
+            },
+            "mtime": 1700000722
+          },
+          "mix/sub/d": {
+            "link": "mix/sub/c"
+          },
+          "mix/x/a": {
+            "content": {
+              "seed": 502822989,
+              "size": 4507
+            },
+            "mtime": 1700000721
+          },
+          "mix/x/b": {
+            "link": "mix/x/a"
+          }
+        }
+      },
+      "untouched": [
+        "mix/keep1",
+        "mix/keep2"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "combined unchanged-content merge+split with untouched hard-linked notes and a new file",
+      "destination": {
+        "files": {
+          "mix/m/a": {
+            "content": {
+              "seed": 884438490,
+              "size": 4738
+            },
+            "mtime": 1700000724
+          },
+          "mix/m/b": {
+            "link": "mix/m/a"
+          },
+          "mix/m/c": {
+            "content": {
+              "seed": 7804,
+              "size": 4748
+            },
+            "mtime": 1700000725
+          },
+          "mix/m/d": {
+            "content": {
+              "seed": 7804,
+              "size": 4748
+            },
+            "mtime": 1700000725
+          },
+          "mix/m/keep.txt": {
+            "link": "mix/m/note.txt"
+          },
+          "mix/m/note.txt": {
+            "content": {
+              "seed": 1103215997,
+              "size": 500
+            },
+            "mtime": 1700000008
+          }
+        }
+      },
+      "id": "mixed_nested-09",
+      "schema_version": 1,
+      "seed": 1665988881,
+      "source": {
+        "files": {
+          "mix/m/a": {
+            "content": {
+              "seed": 884438490,
+              "size": 4738
+            },
+            "mtime": 1700000724
+          },
+          "mix/m/b": {
+            "content": {
+              "seed": 884438490,
+              "size": 4738
+            },
+            "mtime": 1700000724
+          },
+          "mix/m/c": {
+            "content": {
+              "seed": 7804,
+              "size": 4748
+            },
+            "mtime": 1700000725
+          },
+          "mix/m/d": {
+            "link": "mix/m/c"
+          },
+          "mix/m/new.txt": {
+            "content": {
+              "seed": 114542242,
+              "size": 750
+            },
+            "mtime": 1700000729
+          }
+        }
+      },
+      "untouched": [
+        "mix/m/keep.txt",
+        "mix/m/note.txt"
+      ]
+    },
+    {
+      "category": "mixed_nested",
+      "description": "nested re-pair {a,c,e}/{b,d} -> {a,b}/{c,d,e} with unchanged f and stale extra keep link",
+      "destination": {
+        "files": {
+          "mix/t/a": {
+            "content": {
+              "seed": 245260951,
+              "size": 4900
+            },
+            "mtime": 1700000000
+          },
+          "mix/t/b": {
+            "content": {
+              "seed": 1043171626,
+              "size": 4901
+            },
+            "mtime": 1700000001
+          },
+          "mix/t/c": {
+            "link": "mix/t/a"
+          },
+          "mix/t/d": {
+            "link": "mix/t/b"
+          },
+          "mix/t/e": {
+            "link": "mix/t/a"
+          },
+          "mix/t/f": {
+            "content": {
+              "seed": 1092244033,
+              "size": 4902
+            },
+            "mtime": 1700000002
+          },
+          "mix/t/keep": {
+            "link": "mix/t/f"
+          }
+        }
+      },
+      "id": "mixed_nested-10",
+      "schema_version": 1,
+      "seed": 1312298289,
+      "source": {
+        "files": {
+          "mix/t/a": {
+            "content": {
+              "seed": 428532319,
+              "size": 4969
+            },
+            "mtime": 1700000727
+          },
+          "mix/t/b": {
+            "link": "mix/t/a"
+          },
+          "mix/t/c": {
+            "content": {
+              "seed": 28104259,
+              "size": 4970
+            },
+            "mtime": 1700000728
+          },
+          "mix/t/d": {
+            "link": "mix/t/c"
+          },
+          "mix/t/e": {
+            "link": "mix/t/c"
+          },
+          "mix/t/f": {
+            "content": {
+              "seed": 1092244033,
+              "size": 4902
+            },
+            "mtime": 1700000002
+          }
+        }
+      },
+      "untouched": [
+        "mix/t/keep"
+      ]
+    }
+  ],
+  "schema_version": 1
+}

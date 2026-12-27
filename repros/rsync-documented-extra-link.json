@@ -1,0 +1,71 @@
+{
+  "adapter": "rsync-hardlinks",
+  "attempts": 1,
+  "condition": "source_link_merged",
+  "minimization": {
+    "accepted": [
+      {
+        "candidate": "remove untouched note.txt",
+        "evaluation": 1,
+        "metric": 22528
+      },
+      {
+        "candidate": "remove source path s0.bin",
+        "evaluation": 2,
+        "metric": 16384
+      }
+    ],
+    "evaluations": 4,
+    "exhausted_budget": false,
+    "final_metric": 16384,
+    "fixture": {
+      "category": "unchanged_topology",
+      "description": "3 destination files in one hard-link group with identical content/mtime must split into independent source files while an untouched note stays unchanged",
+      "destination": {
+        "files": {
+          "s1.bin": {
+            "content": {
+              "seed": 6548,
+              "size": 4096
+            },
+            "mtime": 1700004200
+          },
+          "s2.bin": {
+            "link": "s1.bin"
+          }
+        }
+      },
+      "id": "unchanged_topology-10",
+      "schema_version": 1,
+      "seed": 5336301,
+      "source": {
+        "files": {
+          "s1.bin": {
+            "content": {
+              "seed": 6548,
+              "size": 4096
+            },
+            "mtime": 1700004200
+          },
+          "s2.bin": {
+            "content": {
+              "seed": 6548,
+              "size": 4096
+            },
+            "mtime": 1700004200
+          }
+        }
+      },
+      "untouched": []
+    },
+    "initial_metric": 23812
+  },
+  "name": "rsync-documented-extra-link",
+  "origin_classification": "documented_limitation",
+  "origin_finding": "rsync-documented-extraneous-hardlinks",
+  "origin_fixture_id": "unchanged_topology-10",
+  "origin_violations": [
+    "source_link_merged"
+  ],
+  "tool_version": "rsync  version 3.5.2  protocol version 33"
+}

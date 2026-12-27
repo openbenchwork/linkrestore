@@ -1,0 +1,253 @@
+{
+  "all_success_passed": true,
+  "check_command": "uv run python experiments/check_gate.py",
+  "criteria": [
+    {
+      "description": "Reproduce restic #22085 on affected release and show absence on fixed release",
+      "id": "S1",
+      "observed": {
+        "affected_adapters": {
+          "restic-0.19.1-always": {
+            "csv_zero_fill_first_cases": 5,
+            "known_issue_cases": 5,
+            "partial_change_cases": 10,
+            "second_pass": 10,
+            "zero_fill_first_cases": 5
+          },
+          "restic-0.19.1-if-changed": {
+            "csv_zero_fill_first_cases": 5,
+            "known_issue_cases": 5,
+            "partial_change_cases": 10,
+            "second_pass": 5,
+            "zero_fill_first_cases": 5
+          }
+        },
+        "fixed_adapters": {
+          "restic-0.20.0-always": {
+            "csv_known_or_zero_fill_cases": 0,
+            "first_pass": 10,
+            "known_issue_cases": 0,
+            "partial_change_cases": 10,
+            "second_pass": 10,
+            "zero_fill_first_cases": 0,
+            "zero_fill_second_cases": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "csv_known_or_zero_fill_cases": 0,
+            "first_pass": 10,
+            "known_issue_cases": 0,
+            "partial_change_cases": 10,
+            "second_pass": 10,
+            "zero_fill_first_cases": 0,
+            "zero_fill_second_cases": 0
+          }
+        },
+        "partial_change_fixtures": 10,
+        "pins": {
+          "0.19.1": {
+            "actual_sha256": "20d4142678d0d95ec11a4759def1b73fd9190abc9ca19e4b62d067c0b387e639",
+            "binary_matches_pin": true,
+            "compressed_matches_pin": true,
+            "installed": true,
+            "pinned_binary_sha256": "20d4142678d0d95ec11a4759def1b73fd9190abc9ca19e4b62d067c0b387e639",
+            "pinned_compressed_sha256": "f415415624dcc452f2a02b8c33641791a8c6d6d3b65bbb3543fcf9a25151585c",
+            "version_output": "restic 0.19.1 compiled with go1.26.4 on linux/amd64",
+            "version_output_matches": true
+          },
+          "0.20.0": {
+            "actual_sha256": "c109579d3a1a4d26094bef5400ac5645fceb1043414c05f51b8fb48272001c72",
+            "binary_matches_pin": true,
+            "compressed_matches_pin": true,
+            "installed": true,
+            "pinned_binary_sha256": "c109579d3a1a4d26094bef5400ac5645fceb1043414c05f51b8fb48272001c72",
+            "pinned_compressed_sha256": "0ccd9fa7885074a24603b051e01bf9bd8b5e45d6a1791e9d9887e9e9372107f7",
+            "version_output": "restic 0.20.0 compiled with go1.27.4 on linux/amd64",
+            "version_output_matches": true
+          }
+        }
+      },
+      "passed": true,
+      "threshold": "Both restic 0.19.1 adapters have >=1 known_issue_22085/zero-fill partial_change case; both restic 0.20.0 adapters have 0 known/zero-fill cases and pass 10/10 partial_change fixtures on first and second restore; pinned binary/compressed SHA-256 hashes verified for both versions. Matrix uses one fresh repository template per pinned version; restic's random per-init chunker polynomial makes the exact affected subset vary between fresh repositories."
+    },
+    {
+      "description": "Publish 100 distinct source/destination configurations",
+      "id": "S2",
+      "observed": {
+        "categories": {
+          "content_swap": 10,
+          "group_transforms": 10,
+          "merge_links": 10,
+          "mixed_nested": 10,
+          "partial_change": 10,
+          "split_links": 10,
+          "split_with_extra_link": 10,
+          "unchanged_timestamps": 10,
+          "unchanged_topology": 10,
+          "untouched_extras": 10
+        },
+        "corpus_sha256": "52a7af57654aa84e34e825c604d93ee97307a81198bb7706d978906d24c059a9",
+        "fixtures": 100,
+        "regeneration_byte_identical": true,
+        "unique_canonical_documents": 100,
+        "unique_ids": 100
+      },
+      "passed": true,
+      "threshold": "fixtures/corpus.json has exactly 100 valid fixtures, 100 unique ids and canonical documents, 10 categories x 10, and equals deterministic regeneration byte-for-byte."
+    },
+    {
+      "description": "Obtain repeatable results on at least two backup/synchronization tools",
+      "id": "S3",
+      "observed": {
+        "families_with_all_cases_identical": [
+          "cp",
+          "restic",
+          "rsync",
+          "tar"
+        ],
+        "full_matrix_cases_by_family": {
+          "cp": 100,
+          "restic": 400,
+          "rsync": 200,
+          "tar": 200
+        },
+        "full_matrix_families_with_100_plus_cases": [
+          "cp",
+          "restic",
+          "rsync",
+          "tar"
+        ],
+        "repeatability_by_family": {
+          "cp": {
+            "cases_compared": 6,
+            "differences": 0,
+            "identical": 6,
+            "repeatable": true
+          },
+          "restic": {
+            "cases_compared": 12,
+            "differences": 0,
+            "identical": 12,
+            "repeatable": true
+          },
+          "rsync": {
+            "cases_compared": 12,
+            "differences": 0,
+            "identical": 12,
+            "repeatable": true
+          },
+          "tar": {
+            "cases_compared": 12,
+            "differences": 0,
+            "identical": 12,
+            "repeatable": true
+          }
+        },
+        "repeatability_cases_compared": 42,
+        "repeatability_cases_per_round": 42,
+        "repeatability_differences": 0,
+        "repeatability_identical_cases": 42,
+        "repeatability_rounds": 2
+      },
+      "passed": true,
+      "threshold": "Two independent real-tool runs over >=20 representative cases with identical outcome signatures for >=2 tool families; full matrix has >=2 real tool families with >=100 cases each."
+    },
+    {
+      "description": "Identify at least one non-historical undocumented/unsupported behavior on fixed release",
+      "id": "S4",
+      "observed": {
+        "by_adapter": {
+          "restic-0.20.0-always": {
+            "findings": {
+              "restic-extra-link-metadata-propagation": 4,
+              "restic-unchanged-hardlink-topology": 9
+            },
+            "non_historical_unexplained_or_unsupported_cases": 13
+          },
+          "restic-0.20.0-if-changed": {
+            "findings": {
+              "restic-extra-link-metadata-propagation": 4,
+              "restic-unchanged-hardlink-topology": 9
+            },
+            "non_historical_unexplained_or_unsupported_cases": 13
+          }
+        },
+        "candidate_caveat_present_in_findings": true,
+        "csv_by_finding": {
+          "restic-extra-link-metadata-propagation": 8,
+          "restic-unchanged-hardlink-topology": 18
+        },
+        "csv_non_historical_cases": 26,
+        "fixed_adapters": [
+          "restic-0.20.0-if-changed",
+          "restic-0.20.0-always"
+        ],
+        "summary_non_historical_cases": 26
+      },
+      "passed": true,
+      "threshold": "On the fixed maintained restic 0.20.0 adapters: >=1 case classified unexpected_divergence or unsupported_semantics with finding != restic-issue-22085-zero-fill, consistent between summary and CSV; findings.md labels candidates not maintainer-confirmed and says no upstream issue was filed."
+    }
+  ],
+  "evidence_sha256": {
+    "findings.md": "299abdb894dae4ff1bf8789aa5d51e7f9dd2cdba789ba5976a4fc0485e69a54d",
+    "fixtures/corpus.json": "52a7af57654aa84e34e825c604d93ee97307a81198bb7706d978906d24c059a9",
+    "repeatability.json": "bfafc5465dca42e35bc8fe7312a7efab42c6ebbcaaaa03bf4f9b72d70dc9da1e",
+    "results.csv": "48c81227f31875ed8f6ce82db80a082f3ab82da2f49305d66eb24c22b075d8d9",
+    "summary.json": "2e56518a7d5ec924caf30a06c97185d9464b5ee08001c184b3d531645f0cf399",
+    "upstream_survey.json": "60767b69c27dac403c5353af8efa1d4fb1ed83b007ff262fa8a8a4e261ad33b2"
+  },
+  "gate_passed": true,
+  "gate_protocol": "GATE_PROTOCOL.md",
+  "kill_criteria": [
+    {
+      "description": "Historical restic bug is the only meaningful result after testing at least 500 cases",
+      "id": "K1",
+      "observed": {
+        "cases_tested": 900,
+        "non_historical_unexplained_or_unsupported_cases": 52,
+        "precondition_at_least_500_cases": true
+      },
+      "triggered": false
+    },
+    {
+      "description": "All remaining discrepancies are straightforward documented limitations",
+      "id": "K2",
+      "observed": {
+        "classification_counts": {
+          "documented_limitation": 133,
+          "known_issue_22085": 10,
+          "pass": 705,
+          "tool_error": 0,
+          "unexpected_divergence": 36,
+          "unsupported_semantics": 16
+        },
+        "non_historical_unexplained_or_unsupported_cases": 52,
+        "non_pass_cases": 195
+      },
+      "triggered": false
+    },
+    {
+      "description": "Existing upstream suites already provide equivalent systematic coverage",
+      "id": "K3",
+      "observed": {
+        "equivalent_coverage_found": false,
+        "equivalent_coverage_tests": [],
+        "heuristic": "test body contains 'os.Link(' AND a snapshot Nodes map with >=2 direct File{ entries",
+        "known_22085_regression_tests": [
+          "TestRestorerOverwriteHardlinkedPartial"
+        ],
+        "survey_hashes_recorded": true,
+        "survey_tag": "v0.20.0",
+        "surveyed_files": [
+          "internal/restorer/restorer_test.go",
+          "internal/restorer/restorer_unix_test.go",
+          "internal/restorer/fileswriter_test.go"
+        ],
+        "total_test_functions": 30
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "project": "linkrestore",
+  "schema_version": 1
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/openbenchwork/linkrestore/fixtures/schema/linkrestore-fixture.schema.json",
+  "title": "LinkRestore corpus document",
+  "description": "A deterministic corpus of populated-destination restore fixtures. Source and destination trees use the same file language: deterministic content recipes (SHAKE-256 stream plus in-place patches) with whole-second mtimes, or hard links to another content file in the same tree. Destination paths absent from the source must be listed in untouched.",
+  "type": "object",
+  "required": ["schema_version", "corpus_seed", "count", "fixtures"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "corpus_seed": { "type": "integer", "minimum": 0 },
+    "count": { "type": "integer", "minimum": 1 },
+    "fixtures": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/fixture" }
+    }
+  },
+  "$defs": {
+    "relPath": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240,
+      "pattern": "^(?!/)(?!.*//)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*(?:^|/)\\.(?:/|$))[^\\x00\\\\]+(?<!/)$"
+    },
+    "content": {
+      "type": "object",
+      "required": ["seed", "size"],
+      "additionalProperties": false,
+      "properties": {
+        "seed": { "type": "integer", "minimum": 0 },
+        "size": { "type": "integer", "minimum": 0, "maximum": 67108864 },
+        "patches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["offset", "hex"],
+            "additionalProperties": false,
+            "properties": {
+              "offset": { "type": "integer", "minimum": 0 },
+              "hex": { "type": "string", "pattern": "^([0-9a-f]{2})+$" }
+            }
+          }
+        }
+      }
+    },
+    "fileEntry": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["link"],
+          "additionalProperties": false,
+          "properties": { "link": { "$ref": "#/$defs/relPath" } }
+        },
+        {
+          "type": "object",
+          "required": ["content", "mtime"],
+          "additionalProperties": false,
+          "properties": {
+            "content": { "$ref": "#/$defs/content" },
+            "mtime": { "type": "integer", "minimum": 0, "maximum": 2147483647 }
+          }
+        }
+      ]
+    },
+    "tree": {
+      "type": "object",
+      "required": ["files"],
+      "additionalProperties": false,
+      "properties": {
+        "files": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "$ref": "#/$defs/fileEntry" }
+        }
+      }
+    },
+    "fixture": {
+      "type": "object",
+      "required": ["schema_version", "id", "category", "description", "seed", "source", "destination", "untouched"],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": { "const": 1 },
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*-[0-9]{2}$" },
+        "category": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+        "description": { "type": "string", "minLength": 1 },
+        "seed": { "type": "integer", "minimum": 0 },
+        "source": { "$ref": "#/$defs/tree" },
+        "destination": { "$ref": "#/$defs/tree" },
+        "untouched": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/relPath" }
+        }
+      }
+    }
+  }
+}

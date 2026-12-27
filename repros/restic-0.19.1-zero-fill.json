@@ -1,0 +1,72 @@
+{
+  "adapter": "restic-0.19.1-if-changed",
+  "attempts": 10,
+  "condition": "content_mismatch_zero_fill",
+  "minimization": {
+    "accepted": [
+      {
+        "candidate": "shrink data.bin from 8388608 to 4194304",
+        "evaluation": 2,
+        "metric": 8391680
+      },
+      {
+        "candidate": "shrink data.bin from 4194304 to 2097152",
+        "evaluation": 4,
+        "metric": 4197376
+      }
+    ],
+    "evaluations": 7,
+    "exhausted_budget": false,
+    "final_metric": 4197376,
+    "fixture": {
+      "category": "partial_change",
+      "description": "partial content change in a 8388608-byte file at offset 4194304 (7 bytes); destination hard-linked to untouched keep.bin",
+      "destination": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "seed": 1592591043,
+              "size": 2097152
+            },
+            "mtime": 1700000000
+          },
+          "keep.bin": {
+            "link": "data.bin"
+          }
+        }
+      },
+      "id": "partial_change-08",
+      "schema_version": 1,
+      "seed": 221074734,
+      "source": {
+        "files": {
+          "data.bin": {
+            "content": {
+              "patches": [
+                {
+                  "hex": "4348414e474544",
+                  "offset": 1048576
+                }
+              ],
+              "seed": 1592591043,
+              "size": 2097152
+            },
+            "mtime": 1700000107
+          }
+        }
+      },
+      "untouched": [
+        "keep.bin"
+      ]
+    },
+    "initial_metric": 16780288
+  },
+  "name": "restic-0.19.1-zero-fill",
+  "origin_classification": "known_issue_22085",
+  "origin_finding": "restic-issue-22085-zero-fill",
+  "origin_fixture_id": "partial_change-08",
+  "origin_violations": [
+    "content_mismatch"
+  ],
+  "tool_version": "restic 0.19.1 compiled with go1.26.4 on linux/amd64"
+}

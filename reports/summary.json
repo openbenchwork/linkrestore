@@ -1,0 +1,2908 @@
+{
+  "adapters": [
+    {
+      "description": "restic 0.19.1 restore --target dst --overwrite if-changed over populated dst",
+      "family": "restic",
+      "name": "restic-0.19.1-if-changed",
+      "pinned_version": "0.19.1",
+      "tool_version": "restic 0.19.1 compiled with go1.26.4 on linux/amd64",
+      "variant": "if-changed"
+    },
+    {
+      "description": "restic 0.19.1 restore --target dst --overwrite always over populated dst",
+      "family": "restic",
+      "name": "restic-0.19.1-always",
+      "pinned_version": "0.19.1",
+      "tool_version": "restic 0.19.1 compiled with go1.26.4 on linux/amd64",
+      "variant": "always"
+    },
+    {
+      "description": "restic 0.20.0 restore --target dst --overwrite if-changed over populated dst",
+      "family": "restic",
+      "name": "restic-0.20.0-if-changed",
+      "pinned_version": "0.20.0",
+      "tool_version": "restic 0.20.0 compiled with go1.27.4 on linux/amd64",
+      "variant": "if-changed"
+    },
+    {
+      "description": "restic 0.20.0 restore --target dst --overwrite always over populated dst",
+      "family": "restic",
+      "name": "restic-0.20.0-always",
+      "pinned_version": "0.20.0",
+      "tool_version": "restic 0.20.0 compiled with go1.27.4 on linux/amd64",
+      "variant": "always"
+    },
+    {
+      "description": "rsync -a --hard-links src/ dst/ over populated dst",
+      "family": "rsync",
+      "name": "rsync-hardlinks",
+      "pinned_version": null,
+      "tool_version": "rsync  version 3.5.2  protocol version 33",
+      "variant": "default"
+    },
+    {
+      "description": "rsync -a --hard-links --inplace src/ dst/ over populated dst",
+      "family": "rsync",
+      "name": "rsync-hardlinks-inplace",
+      "pinned_version": null,
+      "tool_version": "rsync  version 3.5.2  protocol version 33",
+      "variant": "inplace"
+    },
+    {
+      "description": "GNU tar -C src -cf archive.tar . ; tar -C dst -xf archive.tar",
+      "family": "tar",
+      "name": "tar-default",
+      "pinned_version": null,
+      "tool_version": "tar (GNU tar) 1.35",
+      "variant": "default"
+    },
+    {
+      "description": "GNU tar extraction with --overwrite over populated dst",
+      "family": "tar",
+      "name": "tar-overwrite",
+      "pinned_version": null,
+      "tool_version": "tar (GNU tar) 1.35",
+      "variant": "overwrite"
+    },
+    {
+      "description": "cp -a src/. dst/ over populated dst",
+      "family": "cp",
+      "name": "cp-archive",
+      "pinned_version": null,
+      "tool_version": "cp (GNU coreutils) 9.7",
+      "variant": "default"
+    }
+  ],
+  "anomalies": [
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-06",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-06",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-06",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-06",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-07",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-07",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-07",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-07",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-08",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-08",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-08",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-08",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-09",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-09",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-09",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-09",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-10",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-10",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-10",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "unchanged_topology-10",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "group_transforms-03",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "group_transforms-03",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "group_transforms-03",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "group_transforms-03",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-04",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-04",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-04",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-04",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-07",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-07",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-07",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-07",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-09",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.19.1-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-09",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-if-changed",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-09",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    },
+    {
+      "adapter": "restic-0.20.0-always",
+      "classification": "unexpected_divergence",
+      "finding": "restic-unchanged-hardlink-topology",
+      "first_violation_types": [
+        "source_link_merged"
+      ],
+      "fixture_id": "mixed_nested-09",
+      "second_restore_state_changed": false,
+      "second_violation_types": [
+        "source_link_merged"
+      ]
+    }
+  ],
+  "by_adapter": {
+    "cp-archive": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 100,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "command_failures": 0,
+      "description": "cp -a src/. dst/ over populated dst",
+      "extra_link_retained_cases": 0,
+      "family": "cp",
+      "findings": {},
+      "first_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 100,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "pinned_version": null,
+      "second_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 100,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "second_restore_state_changed": 0,
+      "tool_version": "cp (GNU coreutils) 9.7",
+      "variant": "default"
+    },
+    "restic-0.19.1-always": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 5,
+        "pass": 82,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "command_failures": 0,
+      "description": "restic 0.19.1 restore --target dst --overwrite always over populated dst",
+      "extra_link_retained_cases": 13,
+      "family": "restic",
+      "findings": {
+        "restic-extra-link-metadata-propagation": 4,
+        "restic-issue-22085-zero-fill": 5,
+        "restic-unchanged-hardlink-topology": 9
+      },
+      "first_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 5,
+        "pass": 82,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "pinned_version": "0.19.1",
+      "second_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 87,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "second_restore_state_changed": 5,
+      "tool_version": "restic 0.19.1 compiled with go1.26.4 on linux/amd64",
+      "variant": "always"
+    },
+    "restic-0.19.1-if-changed": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 5,
+        "pass": 82,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "command_failures": 0,
+      "description": "restic 0.19.1 restore --target dst --overwrite if-changed over populated dst",
+      "extra_link_retained_cases": 13,
+      "family": "restic",
+      "findings": {
+        "restic-extra-link-metadata-propagation": 4,
+        "restic-issue-22085-zero-fill": 5,
+        "restic-unchanged-hardlink-topology": 9
+      },
+      "first_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 5,
+        "pass": 82,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "pinned_version": "0.19.1",
+      "second_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 5,
+        "pass": 82,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "second_restore_state_changed": 0,
+      "tool_version": "restic 0.19.1 compiled with go1.26.4 on linux/amd64",
+      "variant": "if-changed"
+    },
+    "restic-0.20.0-always": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 87,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "command_failures": 0,
+      "description": "restic 0.20.0 restore --target dst --overwrite always over populated dst",
+      "extra_link_retained_cases": 13,
+      "family": "restic",
+      "findings": {
+        "restic-extra-link-metadata-propagation": 4,
+        "restic-unchanged-hardlink-topology": 9
+      },
+      "first_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 87,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "pinned_version": "0.20.0",
+      "second_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 87,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "second_restore_state_changed": 0,
+      "tool_version": "restic 0.20.0 compiled with go1.27.4 on linux/amd64",
+      "variant": "always"
+    },
+    "restic-0.20.0-if-changed": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 87,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "command_failures": 0,
+      "description": "restic 0.20.0 restore --target dst --overwrite if-changed over populated dst",
+      "extra_link_retained_cases": 13,
+      "family": "restic",
+      "findings": {
+        "restic-extra-link-metadata-propagation": 4,
+        "restic-unchanged-hardlink-topology": 9
+      },
+      "first_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 87,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "pinned_version": "0.20.0",
+      "second_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 87,
+        "tool_error": 0,
+        "unexpected_divergence": 9,
+        "unsupported_semantics": 4
+      },
+      "second_restore_state_changed": 0,
+      "tool_version": "restic 0.20.0 compiled with go1.27.4 on linux/amd64",
+      "variant": "if-changed"
+    },
+    "rsync-hardlinks": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 9,
+        "known_issue_22085": 0,
+        "pass": 91,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "command_failures": 0,
+      "description": "rsync -a --hard-links src/ dst/ over populated dst",
+      "extra_link_retained_cases": 9,
+      "family": "rsync",
+      "findings": {
+        "rsync-documented-extraneous-hardlinks": 9
+      },
+      "first_classifications": {
+        "documented_limitation": 9,
+        "known_issue_22085": 0,
+        "pass": 91,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "pinned_version": null,
+      "second_classifications": {
+        "documented_limitation": 9,
+        "known_issue_22085": 0,
+        "pass": 91,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "second_restore_state_changed": 0,
+      "tool_version": "rsync  version 3.5.2  protocol version 33",
+      "variant": "default"
+    },
+    "rsync-hardlinks-inplace": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 63,
+        "known_issue_22085": 0,
+        "pass": 37,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "command_failures": 0,
+      "description": "rsync -a --hard-links --inplace src/ dst/ over populated dst",
+      "extra_link_retained_cases": 39,
+      "family": "rsync",
+      "findings": {
+        "rsync-inplace-hardlink-caveat": 63
+      },
+      "first_classifications": {
+        "documented_limitation": 63,
+        "known_issue_22085": 0,
+        "pass": 37,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "pinned_version": null,
+      "second_classifications": {
+        "documented_limitation": 63,
+        "known_issue_22085": 0,
+        "pass": 37,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "second_restore_state_changed": 34,
+      "tool_version": "rsync  version 3.5.2  protocol version 33",
+      "variant": "inplace"
+    },
+    "tar-default": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 100,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "command_failures": 0,
+      "description": "GNU tar -C src -cf archive.tar . ; tar -C dst -xf archive.tar",
+      "extra_link_retained_cases": 0,
+      "family": "tar",
+      "findings": {},
+      "first_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 100,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "pinned_version": null,
+      "second_classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 100,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "second_restore_state_changed": 0,
+      "tool_version": "tar (GNU tar) 1.35",
+      "variant": "default"
+    },
+    "tar-overwrite": {
+      "cases": 100,
+      "classifications": {
+        "documented_limitation": 61,
+        "known_issue_22085": 0,
+        "pass": 39,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "command_failures": 0,
+      "description": "GNU tar extraction with --overwrite over populated dst",
+      "extra_link_retained_cases": 37,
+      "family": "tar",
+      "findings": {
+        "tar-overwrite-inplace": 61
+      },
+      "first_classifications": {
+        "documented_limitation": 61,
+        "known_issue_22085": 0,
+        "pass": 39,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "pinned_version": null,
+      "second_classifications": {
+        "documented_limitation": 61,
+        "known_issue_22085": 0,
+        "pass": 39,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "second_restore_state_changed": 0,
+      "tool_version": "tar (GNU tar) 1.35",
+      "variant": "overwrite"
+    }
+  },
+  "by_category": {
+    "content_swap": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 5,
+            "pass": 5
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 5,
+            "pass": 5
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 10,
+        "known_issue_22085": 0,
+        "pass": 80,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    },
+    "group_transforms": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 9,
+            "unexpected_divergence": 1
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 9,
+            "unexpected_divergence": 1
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 9,
+            "unexpected_divergence": 1
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 9,
+            "unexpected_divergence": 1
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 1,
+            "pass": 9
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 6,
+            "pass": 4
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 5,
+            "pass": 5
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 12,
+        "known_issue_22085": 0,
+        "pass": 74,
+        "tool_error": 0,
+        "unexpected_divergence": 4,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    },
+    "merge_links": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 0,
+        "known_issue_22085": 0,
+        "pass": 90,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    },
+    "mixed_nested": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 7,
+            "unexpected_divergence": 3
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 7,
+            "unexpected_divergence": 3
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 7,
+            "unexpected_divergence": 3
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 7,
+            "unexpected_divergence": 3
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 3,
+            "pass": 7
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 10
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 9,
+            "pass": 1
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 22,
+        "known_issue_22085": 0,
+        "pass": 56,
+        "tool_error": 0,
+        "unexpected_divergence": 12,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    },
+    "partial_change": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "known_issue_22085": 5,
+            "pass": 5
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "known_issue_22085": 5,
+            "pass": 5
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 8,
+            "pass": 2
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 8,
+            "pass": 2
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 16,
+        "known_issue_22085": 10,
+        "pass": 64,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    },
+    "split_links": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 10
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 10
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 20,
+        "known_issue_22085": 0,
+        "pass": 70,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    },
+    "split_with_extra_link": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 10
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 10
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 20,
+        "known_issue_22085": 0,
+        "pass": 70,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    },
+    "unchanged_timestamps": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 6,
+            "unsupported_semantics": 4
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 6,
+            "unsupported_semantics": 4
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 6,
+            "unsupported_semantics": 4
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 6,
+            "unsupported_semantics": 4
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 4,
+            "pass": 6
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 4,
+            "pass": 6
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 8,
+        "known_issue_22085": 0,
+        "pass": 66,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 16
+      },
+      "fixtures": 10
+    },
+    "unchanged_topology": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 5,
+            "unexpected_divergence": 5
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 5,
+            "unexpected_divergence": 5
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 5,
+            "unexpected_divergence": 5
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 5,
+            "unexpected_divergence": 5
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 5,
+            "pass": 5
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 5,
+            "pass": 5
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 5,
+            "pass": 5
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 15,
+        "known_issue_22085": 0,
+        "pass": 55,
+        "tool_error": 0,
+        "unexpected_divergence": 20,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    },
+    "untouched_extras": {
+      "by_adapter": {
+        "cp-archive": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.19.1-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-always": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "restic-0.20.0-if-changed": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "rsync-hardlinks-inplace": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 5,
+            "pass": 5
+          }
+        },
+        "tar-default": {
+          "cases": 10,
+          "classifications": {
+            "pass": 10
+          }
+        },
+        "tar-overwrite": {
+          "cases": 10,
+          "classifications": {
+            "documented_limitation": 5,
+            "pass": 5
+          }
+        }
+      },
+      "cases": 90,
+      "classifications": {
+        "documented_limitation": 10,
+        "known_issue_22085": 0,
+        "pass": 80,
+        "tool_error": 0,
+        "unexpected_divergence": 0,
+        "unsupported_semantics": 0
+      },
+      "fixtures": 10
+    }
+  },
+  "corpus": {
+    "categories": {
+      "content_swap": 10,
+      "group_transforms": 10,
+      "merge_links": 10,
+      "mixed_nested": 10,
+      "partial_change": 10,
+      "split_links": 10,
+      "split_with_extra_link": 10,
+      "unchanged_timestamps": 10,
+      "unchanged_topology": 10,
+      "untouched_extras": 10
+    },
+    "distinct_fixture_ids": 100,
+    "fixtures": 100,
+    "sha256": "52a7af57654aa84e34e825c604d93ee97307a81198bb7706d978906d24c059a9"
+  },
+  "environment": {
+    "cpu_count": 14,
+    "machine": "x86_64",
+    "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "python": "3.12.13",
+    "release": "7.0.0-48-generic",
+    "system": "Linux"
+  },
+  "findings": {
+    "restic-extra-link-metadata-propagation": {
+      "adapters": [
+        "restic-0.19.1-always",
+        "restic-0.19.1-if-changed",
+        "restic-0.20.0-always",
+        "restic-0.20.0-if-changed"
+      ],
+      "categories": [
+        "unchanged_timestamps"
+      ],
+      "classifications": [
+        "unsupported_semantics"
+      ],
+      "count": 16,
+      "example_fixtures": [
+        "unchanged_timestamps-04",
+        "unchanged_timestamps-06",
+        "unchanged_timestamps-08",
+        "unchanged_timestamps-10"
+      ],
+      "fixture_ids": [
+        "unchanged_timestamps-04",
+        "unchanged_timestamps-06",
+        "unchanged_timestamps-08",
+        "unchanged_timestamps-10"
+      ]
+    },
+    "restic-issue-22085-zero-fill": {
+      "adapters": [
+        "restic-0.19.1-always",
+        "restic-0.19.1-if-changed"
+      ],
+      "categories": [
+        "partial_change"
+      ],
+      "classifications": [
+        "known_issue_22085"
+      ],
+      "count": 10,
+      "example_fixtures": [
+        "partial_change-04",
+        "partial_change-05",
+        "partial_change-07",
+        "partial_change-08",
+        "partial_change-10"
+      ],
+      "fixture_ids": [
+        "partial_change-04",
+        "partial_change-05",
+        "partial_change-07",
+        "partial_change-08",
+        "partial_change-10"
+      ]
+    },
+    "restic-unchanged-hardlink-topology": {
+      "adapters": [
+        "restic-0.19.1-always",
+        "restic-0.19.1-if-changed",
+        "restic-0.20.0-always",
+        "restic-0.20.0-if-changed"
+      ],
+      "categories": [
+        "group_transforms",
+        "mixed_nested",
+        "unchanged_topology"
+      ],
+      "classifications": [
+        "unexpected_divergence"
+      ],
+      "count": 36,
+      "example_fixtures": [
+        "group_transforms-03",
+        "mixed_nested-04",
+        "mixed_nested-07",
+        "mixed_nested-09",
+        "unchanged_topology-06"
+      ],
+      "fixture_ids": [
+        "group_transforms-03",
+        "mixed_nested-04",
+        "mixed_nested-07",
+        "mixed_nested-09",
+        "unchanged_topology-06",
+        "unchanged_topology-07",
+        "unchanged_topology-08",
+        "unchanged_topology-09",
+        "unchanged_topology-10"
+      ]
+    },
+    "rsync-documented-extraneous-hardlinks": {
+      "adapters": [
+        "rsync-hardlinks"
+      ],
+      "categories": [
+        "group_transforms",
+        "mixed_nested",
+        "unchanged_topology"
+      ],
+      "classifications": [
+        "documented_limitation"
+      ],
+      "count": 9,
+      "example_fixtures": [
+        "group_transforms-03",
+        "mixed_nested-04",
+        "mixed_nested-07",
+        "mixed_nested-09",
+        "unchanged_topology-06"
+      ],
+      "fixture_ids": [
+        "group_transforms-03",
+        "mixed_nested-04",
+        "mixed_nested-07",
+        "mixed_nested-09",
+        "unchanged_topology-06",
+        "unchanged_topology-07",
+        "unchanged_topology-08",
+        "unchanged_topology-09",
+        "unchanged_topology-10"
+      ]
+    },
+    "rsync-inplace-hardlink-caveat": {
+      "adapters": [
+        "rsync-hardlinks-inplace"
+      ],
+      "categories": [
+        "content_swap",
+        "group_transforms",
+        "mixed_nested",
+        "partial_change",
+        "split_links",
+        "split_with_extra_link",
+        "unchanged_timestamps",
+        "unchanged_topology",
+        "untouched_extras"
+      ],
+      "classifications": [
+        "documented_limitation"
+      ],
+      "count": 63,
+      "example_fixtures": [
+        "content_swap-01",
+        "content_swap-03",
+        "content_swap-05",
+        "content_swap-07",
+        "content_swap-09"
+      ],
+      "fixture_ids": [
+        "content_swap-01",
+        "content_swap-03",
+        "content_swap-05",
+        "content_swap-07",
+        "content_swap-09",
+        "group_transforms-01",
+        "group_transforms-03",
+        "group_transforms-04",
+        "group_transforms-05",
+        "group_transforms-06",
+        "group_transforms-10",
+        "mixed_nested-01",
+        "mixed_nested-02",
+        "mixed_nested-03",
+        "mixed_nested-04",
+        "mixed_nested-05",
+        "mixed_nested-06",
+        "mixed_nested-07",
+        "mixed_nested-08",
+        "mixed_nested-09",
+        "mixed_nested-10",
+        "partial_change-01",
+        "partial_change-02",
+        "partial_change-03",
+        "partial_change-04",
+        "partial_change-05",
+        "partial_change-07",
+        "partial_change-08",
+        "partial_change-10",
+        "split_links-01",
+        "split_links-02",
+        "split_links-03",
+        "split_links-04",
+        "split_links-05",
+        "split_links-06",
+        "split_links-07",
+        "split_links-08",
+        "split_links-09",
+        "split_links-10",
+        "split_with_extra_link-01",
+        "split_with_extra_link-02",
+        "split_with_extra_link-03",
+        "split_with_extra_link-04",
+        "split_with_extra_link-05",
+        "split_with_extra_link-06",
+        "split_with_extra_link-07",
+        "split_with_extra_link-08",
+        "split_with_extra_link-09",
+        "split_with_extra_link-10",
+        "unchanged_timestamps-04",
+        "unchanged_timestamps-06",
+        "unchanged_timestamps-08",
+        "unchanged_timestamps-10",
+        "unchanged_topology-06",
+        "unchanged_topology-07",
+        "unchanged_topology-08",
+        "unchanged_topology-09",
+        "unchanged_topology-10",
+        "untouched_extras-02",
+        "untouched_extras-04",
+        "untouched_extras-06",
+        "untouched_extras-08",
+        "untouched_extras-10"
+      ]
+    },
+    "tar-overwrite-inplace": {
+      "adapters": [
+        "tar-overwrite"
+      ],
+      "categories": [
+        "content_swap",
+        "group_transforms",
+        "mixed_nested",
+        "partial_change",
+        "split_links",
+        "split_with_extra_link",
+        "unchanged_timestamps",
+        "unchanged_topology",
+        "untouched_extras"
+      ],
+      "classifications": [
+        "documented_limitation"
+      ],
+      "count": 61,
+      "example_fixtures": [
+        "content_swap-01",
+        "content_swap-03",
+        "content_swap-05",
+        "content_swap-07",
+        "content_swap-09"
+      ],
+      "fixture_ids": [
+        "content_swap-01",
+        "content_swap-03",
+        "content_swap-05",
+        "content_swap-07",
+        "content_swap-09",
+        "group_transforms-01",
+        "group_transforms-03",
+        "group_transforms-04",
+        "group_transforms-06",
+        "group_transforms-10",
+        "mixed_nested-01",
+        "mixed_nested-02",
+        "mixed_nested-03",
+        "mixed_nested-04",
+        "mixed_nested-05",
+        "mixed_nested-06",
+        "mixed_nested-07",
+        "mixed_nested-08",
+        "mixed_nested-09",
+        "partial_change-01",
+        "partial_change-02",
+        "partial_change-03",
+        "partial_change-04",
+        "partial_change-05",
+        "partial_change-07",
+        "partial_change-08",
+        "partial_change-10",
+        "split_links-01",
+        "split_links-02",
+        "split_links-03",
+        "split_links-04",
+        "split_links-05",
+        "split_links-06",
+        "split_links-07",
+        "split_links-08",
+        "split_links-09",
+        "split_links-10",
+        "split_with_extra_link-01",
+        "split_with_extra_link-02",
+        "split_with_extra_link-03",
+        "split_with_extra_link-04",
+        "split_with_extra_link-05",
+        "split_with_extra_link-06",
+        "split_with_extra_link-07",
+        "split_with_extra_link-08",
+        "split_with_extra_link-09",
+        "split_with_extra_link-10",
+        "unchanged_timestamps-04",
+        "unchanged_timestamps-06",
+        "unchanged_timestamps-08",
+        "unchanged_timestamps-10",
+        "unchanged_topology-06",
+        "unchanged_topology-07",
+        "unchanged_topology-08",
+        "unchanged_topology-09",
+        "unchanged_topology-10",
+        "untouched_extras-02",
+        "untouched_extras-04",
+        "untouched_extras-06",
+        "untouched_extras-08",
+        "untouched_extras-10"
+      ]
+    }
+  },
+  "restic_22085": {
+    "by_adapter": {
+      "restic-0.19.1-always": {
+        "first_fail": 5,
+        "first_pass": 5,
+        "known_issue_cases": 5,
+        "mode": "always",
+        "partial_change_cases": 10,
+        "pinned_version": "0.19.1",
+        "second_pass": 10,
+        "second_state_changed": 5,
+        "zero_fill_first_cases": 5,
+        "zero_fill_second_cases": 0
+      },
+      "restic-0.19.1-if-changed": {
+        "first_fail": 5,
+        "first_pass": 5,
+        "known_issue_cases": 5,
+        "mode": "if-changed",
+        "partial_change_cases": 10,
+        "pinned_version": "0.19.1",
+        "second_pass": 5,
+        "second_state_changed": 0,
+        "zero_fill_first_cases": 5,
+        "zero_fill_second_cases": 5
+      },
+      "restic-0.20.0-always": {
+        "first_fail": 0,
+        "first_pass": 10,
+        "known_issue_cases": 0,
+        "mode": "always",
+        "partial_change_cases": 10,
+        "pinned_version": "0.20.0",
+        "second_pass": 10,
+        "second_state_changed": 0,
+        "zero_fill_first_cases": 0,
+        "zero_fill_second_cases": 0
+      },
+      "restic-0.20.0-if-changed": {
+        "first_fail": 0,
+        "first_pass": 10,
+        "known_issue_cases": 0,
+        "mode": "if-changed",
+        "partial_change_cases": 10,
+        "pinned_version": "0.20.0",
+        "second_pass": 10,
+        "second_state_changed": 0,
+        "zero_fill_first_cases": 0,
+        "zero_fill_second_cases": 0
+      }
+    },
+    "fixed_clean_on": [
+      "restic-0.20.0-always",
+      "restic-0.20.0-if-changed"
+    ],
+    "partial_change_sweep": [
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": true,
+        "fixture_id": "partial_change-01",
+        "size_bytes": 4096
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": true,
+        "fixture_id": "partial_change-02",
+        "size_bytes": 65536
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": true,
+        "fixture_id": "partial_change-03",
+        "size_bytes": 524288
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 477498,
+            "second": "pass",
+            "second_restore_state_changed": true,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 477498,
+            "second": "known_issue_22085",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 477498
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": true,
+        "fixture_id": "partial_change-04",
+        "size_bytes": 1048576
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 1004824,
+            "second": "pass",
+            "second_restore_state_changed": true,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 1004824,
+            "second": "known_issue_22085",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 1004824
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": true,
+        "fixture_id": "partial_change-05",
+        "size_bytes": 2097152
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": false,
+        "fixture_id": "partial_change-06",
+        "size_bytes": 2097152
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 2926187,
+            "second": "pass",
+            "second_restore_state_changed": true,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 2926187,
+            "second": "known_issue_22085",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 2926187
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": true,
+        "fixture_id": "partial_change-07",
+        "size_bytes": 4194304
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 7702701,
+            "second": "pass",
+            "second_restore_state_changed": true,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 7702701,
+            "second": "known_issue_22085",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 7702701
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": true,
+        "fixture_id": "partial_change-08",
+        "size_bytes": 8388608
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": false,
+        "fixture_id": "partial_change-09",
+        "size_bytes": 8388608
+      },
+      {
+        "by_adapter": {
+          "restic-0.19.1-always": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 6649844,
+            "second": "pass",
+            "second_restore_state_changed": true,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.19.1-if-changed": {
+            "classification": "known_issue_22085",
+            "first": "known_issue_22085",
+            "first_zeroed_bytes": 6649844,
+            "second": "known_issue_22085",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 6649844
+          },
+          "restic-0.20.0-always": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          },
+          "restic-0.20.0-if-changed": {
+            "classification": "pass",
+            "first": "pass",
+            "first_zeroed_bytes": 0,
+            "second": "pass",
+            "second_restore_state_changed": false,
+            "second_zeroed_bytes": 0
+          }
+        },
+        "destination_linked_to_untouched": true,
+        "fixture_id": "partial_change-10",
+        "size_bytes": 8388608
+      }
+    ],
+    "reproduced": true,
+    "reproduced_on": [
+      "restic-0.19.1-always",
+      "restic-0.19.1-if-changed"
+    ]
+  },
+  "run": {
+    "duration_s": 819.63,
+    "finished_at": "2026-12-27T18:29:59Z",
+    "runtime_dir": "/home/moy/workspaces/projects/linkrestore/.runtime",
+    "scratch_cap_gb": 10.0,
+    "started_at": "2026-12-27T18:16:20Z"
+  },
+  "schema_version": 1,
+  "scratch": {
+    "cap_bytes": 10737418240,
+    "cases_run": 900,
+    "max_case_reserved_bytes": 33818624,
+    "peak_case_directory_bytes": 33562624,
+    "peak_reserved_bytes": 33818624,
+    "total_reserved_bytes": 1543156002
+  },
+  "second_restore": {
+    "cases": [
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-01",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "nested/a.bin",
+          "nested/b.bin",
+          "nested/c.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-02",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a/b/a.bin",
+          "a/b/b.bin",
+          "a/b/c.bin",
+          "a/b/d.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-03",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-04",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "nested/a.bin",
+          "nested/b.bin",
+          "nested/c.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-05",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a/b/a.bin",
+          "a/b/b.bin",
+          "a/b/c.bin",
+          "a/b/d.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-06",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-07",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "nested/a.bin",
+          "nested/b.bin",
+          "nested/c.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-08",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a/b/a.bin",
+          "a/b/b.bin",
+          "a/b/c.bin",
+          "a/b/d.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-09",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_links-10",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "restic-0.19.1-always",
+        "changed_paths": [
+          "data.bin"
+        ],
+        "first_classification": "known_issue_22085",
+        "fixture_id": "partial_change-04",
+        "second_classification": "pass"
+      },
+      {
+        "adapter": "restic-0.19.1-always",
+        "changed_paths": [
+          "data.bin"
+        ],
+        "first_classification": "known_issue_22085",
+        "fixture_id": "partial_change-05",
+        "second_classification": "pass"
+      },
+      {
+        "adapter": "restic-0.19.1-always",
+        "changed_paths": [
+          "data.bin"
+        ],
+        "first_classification": "known_issue_22085",
+        "fixture_id": "partial_change-07",
+        "second_classification": "pass"
+      },
+      {
+        "adapter": "restic-0.19.1-always",
+        "changed_paths": [
+          "data.bin"
+        ],
+        "first_classification": "known_issue_22085",
+        "fixture_id": "partial_change-08",
+        "second_classification": "pass"
+      },
+      {
+        "adapter": "restic-0.19.1-always",
+        "changed_paths": [
+          "data.bin"
+        ],
+        "first_classification": "known_issue_22085",
+        "fixture_id": "partial_change-10",
+        "second_classification": "pass"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin",
+          "keep1.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-01",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "tree/a.bin",
+          "tree/b.bin",
+          "tree/keep1.bin",
+          "tree/keep2.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-02",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin",
+          "keep1.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-03",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "tree/a.bin",
+          "tree/b.bin",
+          "tree/keep1.bin",
+          "tree/keep2.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-04",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin",
+          "keep1.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-05",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "tree/a.bin",
+          "tree/b.bin",
+          "tree/keep1.bin",
+          "tree/keep2.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-06",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin",
+          "c.bin",
+          "keep1.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-07",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "tree/a.bin",
+          "tree/b.bin",
+          "tree/c.bin",
+          "tree/keep1.bin",
+          "tree/keep2.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-08",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a.bin",
+          "b.bin",
+          "c.bin",
+          "keep1.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-09",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "tree/a.bin",
+          "tree/b.bin",
+          "tree/c.bin",
+          "tree/keep1.bin",
+          "tree/keep2.bin"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "split_with_extra_link-10",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a",
+          "b",
+          "c"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "group_transforms-01",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "g/a",
+          "g/b",
+          "g/c"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "group_transforms-04",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "g/a",
+          "g/b",
+          "g/c",
+          "g/d"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "group_transforms-06",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "g/a",
+          "g/b",
+          "g/c"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "group_transforms-10",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a",
+          "b"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "content_swap-01",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a",
+          "b",
+          "c"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "content_swap-03",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a",
+          "b"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "content_swap-05",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a",
+          "b",
+          "c"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "content_swap-07",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "a",
+          "b",
+          "c"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "content_swap-09",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "etc/a.conf",
+          "etc/b.conf",
+          "var/c.dat",
+          "var/data/d.dat"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "mixed_nested-01",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "sub/dd",
+          "sub/ee"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "mixed_nested-02",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "t/a",
+          "t/b",
+          "t/c",
+          "t/d",
+          "t/e"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "mixed_nested-05",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "mix/etc/a.conf",
+          "mix/etc/b.conf",
+          "mix/var/c.dat",
+          "mix/var/data/d.dat"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "mixed_nested-06",
+        "second_classification": "documented_limitation"
+      },
+      {
+        "adapter": "rsync-hardlinks-inplace",
+        "changed_paths": [
+          "mix/t/a",
+          "mix/t/b",
+          "mix/t/c",
+          "mix/t/d",
+          "mix/t/e"
+        ],
+        "first_classification": "documented_limitation",
+        "fixture_id": "mixed_nested-10",
+        "second_classification": "documented_limitation"
+      }
+    ],
+    "state_changed_cases": 39
+  },
+  "tool": {
+    "name": "linkrestore",
+    "version": "0.1.0"
+  },
+  "tools": {
+    "restic": {
+      "0.19.1": {
+        "actual_sha256": "20d4142678d0d95ec11a4759def1b73fd9190abc9ca19e4b62d067c0b387e639",
+        "affects_issue_22085": true,
+        "installed": true,
+        "path": "/home/moy/workspaces/projects/linkrestore/.runtime/tools/restic-0.19.1/restic",
+        "pinned_binary_sha256": "20d4142678d0d95ec11a4759def1b73fd9190abc9ca19e4b62d067c0b387e639",
+        "pinned_compressed_sha256": "f415415624dcc452f2a02b8c33641791a8c6d6d3b65bbb3543fcf9a25151585c",
+        "url": "https://github.com/restic/restic/releases/download/v0.19.1/restic_0.19.1_linux_amd64.bz2",
+        "version_output": "restic 0.19.1 compiled with go1.26.4 on linux/amd64"
+      },
+      "0.20.0": {
+        "actual_sha256": "c109579d3a1a4d26094bef5400ac5645fceb1043414c05f51b8fb48272001c72",
+        "affects_issue_22085": false,
+        "installed": true,
+        "path": "/home/moy/workspaces/projects/linkrestore/.runtime/tools/restic-0.20.0/restic",
+        "pinned_binary_sha256": "c109579d3a1a4d26094bef5400ac5645fceb1043414c05f51b8fb48272001c72",
+        "pinned_compressed_sha256": "0ccd9fa7885074a24603b051e01bf9bd8b5e45d6a1791e9d9887e9e9372107f7",
+        "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_linux_amd64.bz2",
+        "version_output": "restic 0.20.0 compiled with go1.27.4 on linux/amd64"
+      }
+    },
+    "system": {
+      "cp": "cp (GNU coreutils) 9.7",
+      "rsync": "rsync  version 3.5.2  protocol version 33",
+      "tar": "tar (GNU tar) 1.35"
+    }
+  },
+  "totals": {
+    "cases": 900,
+    "classifications": {
+      "documented_limitation": 133,
+      "known_issue_22085": 10,
+      "pass": 705,
+      "tool_error": 0,
+      "unexpected_divergence": 36,
+      "unsupported_semantics": 16
+    },
+    "command_failures": 0,
+    "extra_link_retained_cases": 137,
+    "first_restore_classifications": {
+      "documented_limitation": 133,
+      "known_issue_22085": 10,
+      "pass": 705,
+      "tool_error": 0,
+      "unexpected_divergence": 36,
+      "unsupported_semantics": 16
+    },
+    "first_restore_ok": 705,
+    "second_restore_classifications": {
+      "documented_limitation": 133,
+      "known_issue_22085": 5,
+      "pass": 710,
+      "tool_error": 0,
+      "unexpected_divergence": 36,
+      "unsupported_semantics": 16
+    },
+    "second_restore_ok": 710,
+    "second_restore_state_changed": 39
+  }
+}

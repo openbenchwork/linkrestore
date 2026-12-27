@@ -1,0 +1,62 @@
+{
+  "adapter": "tar-overwrite",
+  "attempts": 1,
+  "condition": "any_violation",
+  "minimization": {
+    "accepted": [],
+    "evaluations": 2,
+    "exhausted_budget": false,
+    "final_metric": 11401,
+    "fixture": {
+      "category": "split_links",
+      "description": "destination group of 2 hard-linked files splits into independent source files",
+      "destination": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 587879799,
+              "size": 2048
+            },
+            "mtime": 1700000000
+          },
+          "b.bin": {
+            "link": "a.bin"
+          }
+        }
+      },
+      "id": "split_links-01",
+      "schema_version": 1,
+      "seed": 1821974184,
+      "source": {
+        "files": {
+          "a.bin": {
+            "content": {
+              "seed": 760155104,
+              "size": 4096
+            },
+            "mtime": 1700000010
+          },
+          "b.bin": {
+            "content": {
+              "seed": 2043101474,
+              "size": 1161
+            },
+            "mtime": 1700000011
+          }
+        }
+      },
+      "untouched": []
+    },
+    "initial_metric": 11401
+  },
+  "name": "tar-overwrite-inplace-hardlink",
+  "origin_classification": "documented_limitation",
+  "origin_finding": "tar-overwrite-inplace",
+  "origin_fixture_id": "split_links-01",
+  "origin_violations": [
+    "content_mismatch",
+    "source_link_merged",
+    "source_mtime_mismatch"
+  ],
+  "tool_version": "tar (GNU tar) 1.35"
+}

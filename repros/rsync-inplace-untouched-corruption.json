@@ -1,0 +1,72 @@
+{
+  "adapter": "rsync-hardlinks-inplace",
+  "attempts": 1,
+  "condition": "untouched_content_changed",
+  "minimization": {
+    "accepted": [
+      {
+        "candidate": "remove untouched sub/keep_a.txt",
+        "evaluation": 2,
+        "metric": 14607
+      },
+      {
+        "candidate": "remove untouched sub/keep_b.txt",
+        "evaluation": 4,
+        "metric": 12951
+      },
+      {
+        "candidate": "remove untouched sub/keep_c.txt",
+        "evaluation": 6,
+        "metric": 11264
+      }
+    ],
+    "evaluations": 7,
+    "exhausted_budget": false,
+    "final_metric": 11264,
+    "fixture": {
+      "category": "untouched_extras",
+      "description": "3 unrelated untouched extras plus an extra hard link to changed data.bin",
+      "destination": {
+        "files": {
+          "sub/data.bin": {
+            "content": {
+              "seed": 1553703680,
+              "size": 4096
+            },
+            "mtime": 1700000000
+          },
+          "sub/data.keep": {
+            "link": "sub/data.bin"
+          }
+        }
+      },
+      "id": "untouched_extras-02",
+      "schema_version": 1,
+      "seed": 459082068,
+      "source": {
+        "files": {
+          "sub/data.bin": {
+            "content": {
+              "seed": 1802198060,
+              "size": 4096
+            },
+            "mtime": 1700000031
+          }
+        }
+      },
+      "untouched": [
+        "sub/data.keep"
+      ]
+    },
+    "initial_metric": 16144
+  },
+  "name": "rsync-inplace-untouched-corruption",
+  "origin_classification": "documented_limitation",
+  "origin_finding": "rsync-inplace-hardlink-caveat",
+  "origin_fixture_id": "untouched_extras-02",
+  "origin_violations": [
+    "untouched_content_changed",
+    "untouched_mtime_changed"
+  ],
+  "tool_version": "rsync  version 3.5.2  protocol version 33"
+}

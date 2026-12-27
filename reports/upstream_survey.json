@@ -1,0 +1,373 @@
+{
+  "bounded_review_note": "Only the three pinned v0.20.0 restorer test files were surveyed. TestRestorerOverwriteHardlinkedPartial creates an extra link outside a single-file snapshot to cover issue #22085; TestRestorerOverwriteBehavior covers overwrite modes without pre-existing destination hard links. No test in this bounded scan combines multiple independent snapshot files with pre-existing destination hard links. This is not a claim of exhaustive novelty.",
+  "equivalent_coverage_found": false,
+  "equivalent_coverage_heuristic": "test body contains 'os.Link(' AND a snapshot Nodes map with >=2 direct File{ entries",
+  "equivalent_coverage_tests": [],
+  "generated_by": "experiments/survey_upstream.py",
+  "known_22085_regression_tests": [
+    "TestRestorerOverwriteHardlinkedPartial"
+  ],
+  "schema_version": 1,
+  "source_files": [
+    {
+      "bytes": 46906,
+      "path": "internal/restorer/restorer_test.go",
+      "sha256": "d7ba758958b96b5158fa851a3a73c9cfd54b004924d83e867a8632369a994ea3",
+      "test_count": 21,
+      "url": "https://raw.githubusercontent.com/restic/restic/v0.20.0/internal/restorer/restorer_test.go"
+    },
+    {
+      "bytes": 4910,
+      "path": "internal/restorer/restorer_unix_test.go",
+      "sha256": "ec04e327334add49bbe293dd7073451a077a6f2bbc98c02a3d4f34f4bef19b48",
+      "test_count": 5,
+      "url": "https://raw.githubusercontent.com/restic/restic/v0.20.0/internal/restorer/restorer_unix_test.go"
+    },
+    {
+      "bytes": 4419,
+      "path": "internal/restorer/fileswriter_test.go",
+      "sha256": "4680657feb78ddace0f5b99d109724d2c2d021a5fb9bfe4e2b473f65b158e6b0",
+      "test_count": 4,
+      "url": "https://raw.githubusercontent.com/restic/restic/v0.20.0/internal/restorer/fileswriter_test.go"
+    }
+  ],
+  "tag": "v0.20.0",
+  "tests": [
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorer",
+      "snapshot_file_node_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerRelative",
+      "snapshot_file_node_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerTraverseTree",
+      "snapshot_file_node_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerConsistentTimestampsAndPermissions",
+      "snapshot_file_node_counts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestVerifyCancel",
+      "snapshot_file_node_counts": [
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerSparseFiles",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerSparseOverwrite",
+      "snapshot_file_node_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerOverwriteBehavior",
+      "snapshot_file_node_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerOverwritePartial",
+      "snapshot_file_node_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerOverwriteSpecial",
+      "snapshot_file_node_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreModified",
+      "snapshot_file_node_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreIfChanged",
+      "snapshot_file_node_counts": [
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreDryRun",
+      "snapshot_file_node_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreDryRunDelete",
+      "snapshot_file_node_counts": [
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreOverwriteDirectory",
+      "snapshot_file_node_counts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreDelete",
+      "snapshot_file_node_counts": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreDeleteUnloadableTree",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreToFile",
+      "snapshot_file_node_counts": [
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerLongPath",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreDuplicateNodeNames",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestoreUnorderedNodeNames",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_unix_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerRestoreEmptyHardlinkedFields",
+      "snapshot_file_node_counts": [
+        0,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_unix_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerProgressBar",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_unix_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerProgressBarDryRun",
+      "snapshot_file_node_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_unix_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestRestorePermissions",
+      "snapshot_file_node_counts": [
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/restorer_unix_test.go",
+      "has_os_link": true,
+      "multi_file_snapshot": false,
+      "name": "TestRestorerOverwriteHardlinkedPartial",
+      "snapshot_file_node_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/fileswriter_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestFilesWriterBasic",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/fileswriter_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestFilesWriterRecursiveOverwrite",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/fileswriter_test.go",
+      "has_os_link": true,
+      "multi_file_snapshot": false,
+      "name": "TestCreateFile",
+      "snapshot_file_node_counts": []
+    },
+    {
+      "equivalent_topology_heuristic_match": false,
+      "file": "internal/restorer/fileswriter_test.go",
+      "has_os_link": false,
+      "multi_file_snapshot": false,
+      "name": "TestCreateFileRecursiveDelete",
+      "snapshot_file_node_counts": []
+    }
+  ],
+  "tests_with_os_link": [
+    "TestRestorerOverwriteHardlinkedPartial",
+    "TestCreateFile"
+  ],
+  "total_test_functions": 30,
+  "upstream_repo": "restic/restic"
+}
